@@ -1,0 +1,10 @@
+---
+const { item } = Astro.props;
+const {link:url, slug, title, image, category, summary, sourceName, pubDate} = item;
+---
+<button type="button" class="bookmark-btn" aria-label="Save article" aria-pressed="false"
+  data-story={JSON.stringify({url,slug,title,image,category,summary,sourceName,pubDate})}>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-4-7 4z"/>
+  </svg>
+</button>

@@ -1,7 +1,7 @@
 import Parser from 'rss-parser';
 import fs from 'fs';
 import path from 'path';
-import * as cheerio from 'cheerio';
+import { cleanText, fetchPage } from './preview.js';
 import crypto from 'crypto';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
@@ -62,7 +62,7 @@ if (groqEnabled) {
 }
 
 if (!geminiEnabled && !groqEnabled) {
-  console.log('⚠️  No AI provider available — all summaries will fall back to RSS excerpts.\n');
+  console.log('No AI provider available. Stories without expanded previews will use RSS excerpts.\n');
 }
 
 
@@ -92,8 +92,8 @@ const SOURCES = [
 ];
 
 const TOPIC_KEYWORDS = [
-  { id: "Quantum Physics", terms: ["quantum", "entanglement", "qubit", "qubits", "spin", "superposition", "decoherence"] },
-  { id: "Astrophysics", terms: ["space", "universe", "galaxy", "galaxies", "star", "stars", "planet", "planets", "nasa", "webb", "black hole", "cosmos", "solar", "asteroid"] },
+  { id: "Quantum Physics", terms: ["quantum", "entanglement", "qubit", "qubits", "quantum spin", "superposition", "decoherence"] },
+  { id: "Astrophysics", terms: ["space", "universe", "galaxy", "galaxies", "star", "stars", "planet", "planets", "nasa", "webb", "black hole", "cosmos", "solar", "asteroid", "comet", "hubble"] },
   { id: "High Energy", terms: ["particle", "particles", "collider", "cern", "lhc", "neutrino", "boson", "dark matter", "antimatter", "symmetry", "quark"] },
   { id: "Nanotech", terms: ["nano", "nanotech", "nanotechnology", "nanoscale", "graphene", "material science", "microscopic", "molecular", "carbon nanotube"] },
   { id: "Robotics", terms: ["robot", "robots", "robotics", "robotic", "drone", "drones", "autonomous", "actuator", "bionic", "android", "automation"] },
@@ -125,10 +125,10 @@ const THEME_GALLERY = {
     "https://images.pexels.com/photos/586030/pexels-photo-586030.jpeg?auto=compress&cs=tinysrgb&w=800"
   ],
   "High Energy": [
-     "https://images.pexels.com/photos/60022/pexels-photo-60022.jpeg?auto=compress&cs=tinysrgb&w=800",
-     "https://images.pexels.com/photos/256302/pexels-photo-256302.jpeg?auto=compress&cs=tinysrgb&w=800",
-     "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
-     "https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg?auto=compress&cs=tinysrgb&w=800"
+    "https://images.pexels.com/photos/60022/pexels-photo-60022.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/256302/pexels-photo-256302.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg?auto=compress&cs=tinysrgb&w=800"
   ],
   "Nanotech": [
     "https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -197,24 +197,6 @@ function getFallbackImage(category) {
 }
 
 
-async function getOgImage(url) {
-  try {
-    const response = await fetch(url, {
-      headers: { 
-        'User-Agent': 'Upsilon-Hub-NewsAggregator/1.0 (+https://upsilon-hub.vercel.app)',
-        'Accept': 'text/html'
-      },
-      signal: AbortSignal.timeout(5000)
-    });
-    if (!response.ok) return null;
-    const html = await response.text();
-    const $ = cheerio.load(html);
-    return $('meta[property="og:image"]').attr('content') || null;
-  } catch {
-    return null;
-  }
-}
-
 function generateSlug(title, url) {
   const baseSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
   // hash the article URL so the slug is always the same for the same article,
@@ -224,11 +206,9 @@ function generateSlug(title, url) {
 }
 
 function getRssExcerpt(item) {
-  const rawContent = item.content || item['content:encoded'] || '';
-  const snippetText = item.contentSnippet || '';
-  const stripped = rawContent.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  const best = stripped.length > snippetText.length ? stripped : snippetText;
-  return best.slice(0, 600).trim();
+  const best = [item.contentSnippet, item.content, item['content:encoded']]
+    .map(value => cleanText(value || '')).sort((a, b) => b.length - a.length)[0];
+  return best.length > 900 ? best.slice(0, 900).replace(/\s+\S*$/, '') + '…' : best;
 }
 
 
@@ -350,7 +330,7 @@ async function generateAiSummary(title, sourceName, rssExcerpt, category) {
 
 
 async function fetchNews() {
-  console.log("🚀 Starting Upsilon Hub fetch (RSS excerpt mode — copyright safe)...\n");
+  console.log("🚀 Starting Upsilon Hub fetch (publisher previews)...\n");
   const startTime = Date.now();
   let allNews = [];
   let aiCount = 0;
@@ -359,7 +339,7 @@ async function fetchNews() {
   for (const source of SOURCES) {
     try {
       console.log(`📡 Contacting ${source.name}...`);
-      
+
       const feed = await Promise.race([
         parser.parseURL(source.url),
         new Promise((_, reject) => setTimeout(() => reject(new Error('Feed timeout')), 15000))
@@ -367,6 +347,8 @@ async function fetchNews() {
 
       const classified = [];
       for (const item of feed.items.slice(0, 20)) {
+        if (!/^https?:\/\//i.test(item.link) || !item.title) continue;
+        item.title = cleanText(item.title);
         let category = classifyArticle(item);
         if (!category) {
           if (source.name === "IEEE Spectrum" && isRoboticsValid(item)) category = "Robotics";
@@ -380,18 +362,17 @@ async function fetchNews() {
         continue;
       }
 
-      // fire all OG image requests at once per source — serial would be >5s per article
-      console.log(`   ↳ Fetching ${classified.length} OG images in parallel...`);
-      const ogImages = await Promise.all(
-        classified.map(({ item }) => getOgImage(item.link))
-      );
+      const pages = [];
+      for (let i = 0; i < classified.length; i += 4) {
+        pages.push(...await Promise.all(classified.slice(i, i + 4).map(({ item }) => fetchPage(item.link))));
+      }
 
       let sourceCount = 0;
 
       // AI calls stay serial so we can throttle them properly
       for (let i = 0; i < classified.length; i++) {
         const { item, category } = classified[i];
-        const ogImage = ogImages[i];
+        const { image: ogImage, preview: opening } = pages[i];
         const image = ogImage || getFallbackImage(category);
         const isReal = !!ogImage;
 
@@ -399,16 +380,16 @@ async function fetchNews() {
 
         const slug = generateSlug(item.title, item.link);
         const rssExcerpt = getRssExcerpt(item);
-        const summary = item.contentSnippet 
-          ? item.contentSnippet.substring(0, 160).trim() + "..."
-          : rssExcerpt.substring(0, 160).trim() + "...";
+        const preview = opening?.length > rssExcerpt.length ? opening : null;
+        const teaser = rssExcerpt || preview?.split('\n')[0] || '';
+        const summary = teaser.length > 180 ? teaser.slice(0, 180) + '…' : teaser;
 
         // reuse cached summaries — no API call needed if we've seen this URL before
-        let aiSummary = summaryCache[item.link] || null;
+        let aiSummary = preview ? null : summaryCache[item.link] || null;
         if (aiSummary) {
           process.stdout.write('(cached) ');
           cachedCount++;
-        } else {
+        } else if (!preview && rssExcerpt) {
           aiSummary = await generateAiSummary(item.title, source.name, rssExcerpt, category);
           if (aiSummary) {
             summaryCache[item.link] = aiSummary;
@@ -429,6 +410,7 @@ async function fetchNews() {
           isReal,
           summary,
           excerpt: rssExcerpt,
+          ...(preview && { preview }),
           ...(aiSummary && { aiSummary }),
         });
 
@@ -436,17 +418,20 @@ async function fetchNews() {
       }
 
       console.log(`   ✅ ${sourceCount} articles added from ${source.name}`);
-    } catch (error) { 
-      console.error(`   ❌ Error: ${error.message}`); 
+    } catch (error) {
+      console.error(`   ❌ Error: ${error.message}`);
     }
   }
 
-  allNews.sort((a, b) => {
-    if (a.isReal === b.isReal) return 0.5 - Math.random();
-    return (b.isReal ? 1 : 0) - (a.isReal ? 1 : 0);
-  });
+  if (!allNews.length) throw new Error('No news fetched. Keeping the previous edition.');
+  allNews = [...new Map(allNews.map(item => [item.link, item])).values()];
+  allNews.sort((a, b) => (Date.parse(b.pubDate) || 0) - (Date.parse(a.pubDate) || 0));
 
   const realCount = allNews.filter(n => n.isReal).length;
+  const expanded = allNews.filter(n => n.preview).length;
+  const coverage = `Expanded publisher previews for ${expanded} of ${allNews.length} stories.\n`;
+  console.log(coverage);
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, coverage);
 
   fs.writeFileSync(CACHE_PATH, JSON.stringify(summaryCache, null, 2));
   console.log(`💾 Summary cache saved (${Object.keys(summaryCache).length} total entries).`);
@@ -459,9 +444,8 @@ async function fetchNews() {
   const secs = totalSecs % 60;
   console.log(`\n🎉 DONE! ${allNews.length} articles saved in ${mins}m ${secs}s.`);
   console.log(`🖼️  OG Images: ${realCount} | 🤖 AI Summaries: ${aiCount} (${cachedCount} cached, ${newGeminiCallsThisRun} new Gemini)${geminiQuotaExhausted ? ' — Gemini quota hit' : ''}${groqQuotaExhausted ? ' — Groq quota hit' : ''}`);
-  console.log(`✅ Copyright-safe: RSS excerpts only. No full article reproduction.`);
-  
-  process.exit(0); 
+
+  process.exit(0);
 }
 
 fetchNews();

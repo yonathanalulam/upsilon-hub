@@ -1,44 +1,80 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import NewsCard from '../components/NewsCard.astro';
-import FadeIn from '../components/FadeIn.jsx';
-import newsData from '../data/news.json';
+import news from '../data/news.json';
 
-const safeNews = newsData || [];
+const sorted = [...news].sort((a,b) => (Date.parse(b.pubDate)||0) - (Date.parse(a.pubDate)||0));
+const recent = sorted.slice(0,12);
+const lead = recent.find(item => item.isReal && item.preview && /(?:1920|2048|2560|3840)[-x]/.test(item.image) && !/review|\(photo\)/i.test(item.title))
+  || recent.find(item => item.isReal && item.preview) || recent.find(item => item.isReal) || sorted[0];
+const topics = new Set([lead?.category]);
+const publishers = new Set([lead?.sourceName]);
+const briefs: typeof sorted = [];
+// Mix publishers within the current edition, then fill gaps from the rest of the feed.
+for (const pool of [recent, sorted]) {
+  for (const item of pool) {
+    if (briefs.length === 3) break;
+    if (topics.has(item.category) || (pool === recent && publishers.has(item.sourceName))) continue;
+    topics.add(item.category);
+    publishers.add(item.sourceName);
+    briefs.push(item);
+  }
+}
+const remaining = sorted.filter(item => item !== lead && !briefs.includes(item));
+const categories = [...new Set(news.map(item => item.category))].sort();
+const date = sorted[0]?.pubDate;
 ---
-
 <Layout title="Upsilon Hub">
-  
-  <div class="flex flex-col gap-12 pb-20">
-    
-    <header class="mb-8 mt-8 border-b border-gray-200 dark:border-gray-800 pb-6">
-      <h1 class="text-3xl md:text-4xl font-bold text-text-light dark:text-text-dark mb-4">
-        Latest Research
-      </h1>
-      <p class="text-lg text-gray-600 dark:text-gray-400">
-        Reports from leading research institutions.
-      </p>
-    </header>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-      {safeNews.map((item, index) => (
-  
-        <FadeIn client:load delay={(index % 6) * 0.05}>
-          <div class="h-full">
-            <NewsCard 
-              title={item.title}
-              category={item.category}
-              image={item.image}
-              summary={item.summary}
-              url={item.link}
-              sourceName={item.sourceName}
-              slug={item.slug}
-            />
-          </div>
-        </FadeIn>
-      ))}
-    </div>
-
+  <h1 class="sr-only">Physics news and research</h1>
+  <div class="edition-bar">
+    {date && <time datetime={new Date(date).toISOString()}>{new Date(date).toLocaleDateString('en-US',{weekday:'long', month:'long',day:'numeric', year:'numeric',timeZone:'UTC'})}</time>}
+    <button id="personalize" aria-haspopup="dialog">
+      <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M2 7h4m6 0h10M2 17h10m6 0h4"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>
+      My topics
+    </button>
   </div>
-
+  <dialog id="topics-dialog" aria-labelledby="choose-title">
+    <form method="dialog">
+      <h2 id="choose-title" class="section-title">My topics</h2>
+      <p class="muted my-4">Choose the topics you want to see more often. Your bookmarks, recent stories and reading time also shape your picks in this browser.</p>
+      <div class="choices">{categories.map(cat => <label><input type="checkbox" value={cat}/>{cat}</label>)}</div>
+      <div class="dialog-actions">
+        <button id="reset" type="button">Clear reading history</button>
+        <button value="cancel">Cancel</button>
+        <button value="apply" class="action">Apply</button>
+      </div>
+    </form>
+  </dialog>
+  {lead && <section class="edition" aria-label="Top stories">
+    <NewsCard item={lead} variant="lead"/>
+    <div class="rail">
+      <h2 class="section-title">Top stories</h2>
+      {briefs.map(item => <NewsCard item={item} variant="brief"/>)}
+    </div>
+  </section>}
+  <a id="resume" hidden><strong>Continue reading</strong><span></span> →</a>
+  <section id="personal" hidden>
+    <div class="section-line">
+      <h2 class="section-title">For you</h2>
+      <button id="adjust">Edit interests</button>
+    </div>
+    <div class="stories"></div>
+  </section>
+  <section>
+    <div class="section-line">
+      <h2 class="section-title" id="feed-title">Latest research</h2>
+      <div class="feed-controls">
+        <label class="search">
+          <svg width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" aria-label="Search stories" placeholder="Search stories"/>
+        </label>
+        <button id="view" aria-label="List view" aria-pressed="false" title="List view">
+          <svg width="20" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2 5h3m3 0h14M2 12h3m3 0h14M2 19h3m3 0h14"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="stories" id="latest">{remaining.map(item => <NewsCard item={item}/>)}</div>
+    <p id="no-results" hidden>No matching stories. Try another topic or publisher.</p>
+    <button id="more" hidden>Show more stories ↓</button>
+  </section>
 </Layout>
