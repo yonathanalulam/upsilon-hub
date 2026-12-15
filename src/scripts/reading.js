@@ -138,6 +138,15 @@ if (reader) {
   document.addEventListener('visibilitychange', () => { if (document.hidden) checkpoint(); });
   window.addEventListener('pagehide', checkpoint);
 
+  const width = document.querySelector('#reading-width');
+  const savedWidth = preference('ups_width', 'standard');
+  if (['narrow','standard','wide'].includes(savedWidth)) width.value = savedWidth;
+  reader.dataset.width = width.value;
+  width.addEventListener('change', () => {
+    reader.dataset.width = width.value;
+    store('ups_width', width.value);
+  });
+
   const smaller = document.querySelector('#smaller');
   const larger = document.querySelector('#larger');
   let size = Number(preference('ups_size', 20)) || 20;

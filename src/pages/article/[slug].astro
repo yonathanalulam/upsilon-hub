@@ -26,6 +26,14 @@ const related = recommend(news.map(item => ({...item,url:item.link})), [{title,c
       </div>
       <div class="reader-tools">
         <span>{minutes} min {preview || !aiSummary ? 'preview' : 'summary'}</span>
+        <label class="measure">
+          <span class="sr-only">Reading width</span>
+          <select id="reading-width" title="Reading width">
+            <option value="narrow">Narrow</option>
+            <option value="standard" selected>Standard</option>
+            <option value="wide">Wide</option>
+          </select>
+        </label>
         <button id="smaller" aria-label="Decrease text size">A−</button>
         <button id="larger" aria-label="Increase text size">A+</button>
         <button id="copy-link" aria-label="Copy article link" title="Copy article link">

@@ -5,19 +5,19 @@ export default {
 	theme: {
 		extend: {
 			colors: {
-				'background-light': '#fff5d7', // Ragin Beige
+				'background-light': 'var(--paper)',
 				'surface-light': '#ffffff',
 				'primary-light': '#ff5e6c', // Coral Pink
 				'secondary-light': '#feb300', // Sleuthe Yellow
 				'accent-light': '#ffaaab', // Pink Leaf
-				'text-light': '#4a4a4a',
+				'text-light': 'var(--ink)',
 
-				'background-dark': '#121212', // Pure Dark Gray
+				'background-dark': 'var(--paper)',
 				'surface-dark': '#1e1e1e', // Slightly lighter dark
 				'primary-dark': '#ff5e6c', // Coral Pink
 				'secondary-dark': '#feb300', // Sleuthe Yellow
 				'accent-dark': '#ffaaab', // Pink Leaf
-				'text-dark': '#fff5d7', // Ragin Beige text
+				'text-dark': 'var(--ink)',
 			},
 			fontFamily: {
 				sans: [
