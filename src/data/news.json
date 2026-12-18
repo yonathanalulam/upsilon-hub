@@ -1,15 +1,374 @@
 [
   {
-    "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+    "title": "New form of radioactive decay may have been hiding in plain sight",
+    "link": "https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/",
+    "slug": "new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight-ccb0a070",
+    "pubDate": "Fri, 18 Dec 2026 09:00:52 +0000",
+    "category": "Quantum Physics",
+    "sourceName": "Physics World",
+    "image": "https://physicsworld.com/wp-content/uploads/2026/12/alpha-beta-decay.png",
+    "isReal": true,
+    "summary": "Can an atomic nucleus undergo two familiar forms of radioactive decay at once? The idea started as a joke between Chong Qi at the KTH Royal Institute of Technology in Stockholm, Sw…",
+    "excerpt": "Can an atomic nucleus undergo two familiar forms of radioactive decay at once? The idea started as a joke between Chong Qi at the KTH Royal Institute of Technology in Stockholm, Sweden, and his colleague Wenqiang Zhang at the Chinese Academy of Sciences. Since then, though, the pair have turned their thought experiment into a genuine theoretical proposal for a process they term “alpha-beta decay”, which they describe in Physical Review Letters. If an atomic nucleus is going to decay, it usually does it in one of three ways. The first is alpha decay, which produces two protons and two neutrons bound tightly together in an alpha particle. The second is beta decay, in which the nucleus emits an electron or its antimatter counterpart, a positron, along with an antineutrino or neutrino, respectively. And the third is gamma decay, which produces high-energy photons. In each case, the nucleus…",
+    "preview": "Can an atomic nucleus undergo two familiar forms of radioactive decay at once? The idea started as a joke between Chong Qi at the KTH Royal Institute of Technology in Stockholm, Sweden, and his colleague Wenqiang Zhang at the Chinese Academy of Sciences. Since then, though, the pair have turned their thought experiment into a genuine theoretical proposal for a process they term “alpha-beta decay”, which they describe in Physical Review Letters.\n\nIf an atomic nucleus is going to decay, it usually does it in one of three ways. The first is alpha decay, which produces two protons and two neutrons bound tightly together in an alpha particle. The second is beta decay, in which the nucleus emits an electron or its antimatter counterpart, a positron, along with an antineutrino or neutrino, respectively. And the third is gamma decay, which produces high-energy photons. In each case, the nucleus ends up in a lower-energy state.\n\nBut there are also more exotic possibilities. One of the best-known is double beta decay, which occurs in isotopes such as xenon-136. While it is energetically impossible for these nuclei to undergo a single beta decay, they can undergo two such decays in a single quantum transition.\n\nDouble gamma and double alpha decay have not been observed yet, but they remain active research topics, and it was while studying the latter that Qi began to wonder whether two different kinds of decay – alpha and beta – could happen in a single quantum transition. “Sometimes we start with something like a joke or a homework exercise, and very surprising physics comes out,” he says."
+  },
+  {
+    "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+    "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+    "slug": "nasa-targeting-jan-19-for-bounceback-launch-of-boeing-s-starliner-astronaut-taxi-6e26a98d",
+    "pubDate": "Fri, 18 Dec 2026 00:04:09 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
+    "isReal": true,
+    "summary": "Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan.NASA announced today (Dec. 17) that it's targeting Jan. 19 for t…",
+    "excerpt": "Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan.NASA announced today (Dec. 17) that it's targeting Jan. 19 for the launch of Starliner's next mission, an uncrewed jaunt to the International Space Station (ISS) called Starliner-1. It will be Starliner's first liftoff since June 5, 2024, when the capsule carried NASA astronauts Suni Williams and Butch Wilmore to the orbiting lab on the Crew Flight Test (CFT) mission.Things did not go according to plan on CFT. While Starliner reached the ISS safely, it suffered several problems during the flight, including helium leaks and thruster failures. NASA deemed it too risky to bring Williams and Wilmore home on Starliner, turning a planned 10-day mission into an eight-month odyssey for the astronauts. Starliner came home safely uncrewed in September 2024, but the two astronauts…",
+    "preview": "Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan.\n\nNASA announced today (Dec. 17) that it's targeting Jan. 19 for the launch of Starliner's next mission, an uncrewed jaunt to the International Space Station (ISS) called Starliner-1.\n\nIt will be Starliner's first liftoff since June 5, 2024, when the capsule carried NASA astronauts Suni Williams and Butch Wilmore to the orbiting lab on the Crew Flight Test (CFT) mission.\n\nThings did not go according to plan on CFT. While Starliner reached the ISS safely, it suffered several problems during the flight, including helium leaks and thruster failures.\n\nNASA deemed it too risky to bring Williams and Wilmore home on Starliner, turning a planned 10-day mission into an eight-month odyssey for the astronauts. Starliner came home safely uncrewed in September 2024, but the two astronauts stayed aboard the ISS until March 2025, when they returned to Earth on a SpaceX Crew Dragon capsule."
+  },
+  {
+    "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+    "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+    "slug": "q-a-how-40-years-of-loop-quantum-gravity-have-shaped-astronomy-and-physics-d85fa007",
+    "pubDate": "Thu, 17 Dec 2026 17:10:01 EST",
+    "category": "Quantum Physics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/qa-how-40-years-of-loo.jpg",
+    "isReal": true,
+    "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as …",
+    "excerpt": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of describing physics, they cannot be used together as is. One field that arose to help bridge that gap is loop quantum gravity, sparked by a landmark paper by a Penn State professor that celebrates its 40th anniversary this year.",
+    "preview": "Abhay Ashtekar, Atherton professor of physics and founding director of the Institute for Gravitation and the Cosmos at Penn State, wrote the 1986 paper that laid the foundation for this quantum theory of spacetime. The field has grown to include dozens of research groups worldwide as well as the International Society on Loop Quantum Gravity.\n\nAt the society's biannual conference this summer in Hangzhou, China, members of the field celebrated the 40th anniversary of Ashtekar's seminal paper, and Ashtekar opened and closed the conference with presentations about the evolution, status and future of the field. The society also created and presented several inaugural awards in Ashtekar's name, including an award for midcareer scientists and awards for the best presentations by postdoctoral researchers and graduate students.\n\nIn this Q&A, Ashtekar discussed the birth of loop quantum gravity, the growth of the field and its impact on physics and astronomy.\n\nBroadly, Einstein's theory describes the gravity of astronomical objects, while quantum mechanics describes physics at subatomic scales, but putting the two together for a holistic view of the universe is challenging because of the very different ways they are built.\n\nThe fundamental shift in Einstein's theory is that space and time are no longer static and flat. In Newton's theory, gravity acts as an invisible force between two objects. In Einstein's theory, objects with mass actually warp space and time. Gravity is an intrinsic part of this curved, continuous spacetime, which impacts how objects move through it."
+  },
+  {
+    "title": "Extreme cold advance paves the way for interconnected quantum computers",
+    "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+    "slug": "extreme-cold-advance-paves-the-way-for-interconnected-quantum-computers-035b2991",
+    "pubDate": "Thu, 17 Dec 2026 17:00:04 EST",
+    "category": "Quantum Physics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/breakthrough-in-extrem.jpg",
+    "isReal": true,
+    "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reac…",
+    "excerpt": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University of Technology in Sweden have now taken an important step toward connecting multiple quantum computers into networks—a solution that could prove crucial for large-scale quantum computing in the future.",
+    "preview": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University of Technology in Sweden have now taken an important step toward connecting multiple quantum computers into networks—a solution that could prove crucial for large-scale quantum computing in the future.\n\nFor quantum computers to become practically useful, they need to be built on a much larger scale than is currently possible. The size of a quantum computer is typically measured by the number of qubits (quantum bits): the more qubits, the greater the computational power. Scaling up a quantum system by simply adding more and more qubits, however, presents an immense engineering challenge. The more qubits that must function in tandem, the more difficult it becomes to protect delicate quantum states from interference and errors.\n\nAt Chalmers, a group of quantum researchers is now exploring an entirely different path forward. Instead of expanding a single quantum system one qubit at a time, they are working to connect separate quantum computers, thereby boosting their combined computational power."
+  },
+  {
+    "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+    "link": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+    "slug": "on-this-day-in-space-dec-17-2012-nasa-s-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel-ef416257",
+    "pubDate": "Thu, 17 Dec 2026 21:57:09 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/cHFkDSpwcRCrKRwdtzXfEE-2500-80.jpg",
+    "isReal": true,
+    "summary": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon. GRAIL stands for Gravity Recovery And Interior Laboratory, and the mission consisted of two spacecraft named E…",
+    "excerpt": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon. GRAIL stands for Gravity Recovery And Interior Laboratory, and the mission consisted of two spacecraft named Ebb and Flow that were about the size of a washer and dryer. They orbited the moon in tandem to map the moon's gravity field. The mission lasted about nine months, and they even completed an extended mission before the spacecraft began to run low on fuel, so NASA decided it was time to power them down. Both spacecraft bit the lunar dust pretty violently, falling faster than 3,700 mph.NASA's twin GRAIL spacecraft mapped the moon's gravity like never before. Then they crashed into the lunar surface, ending with a bang. (Image credit: NASA/JPL-Caltech)Why it matteredNASA's GRAIL moon mission was a novel Discovery-class flight designed to answer a very specific question: What can the moon's gravitational field…",
+    "preview": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon.\n\nGRAIL stands for Gravity Recovery And Interior Laboratory, and the mission consisted of two spacecraft named Ebb and Flow that were about the size of a washer and dryer.\n\nThey orbited the moon in tandem to map the moon's gravity field. The mission lasted about nine months, and they even completed an extended mission before the spacecraft began to run low on fuel, so NASA decided it was time to power them down. Both spacecraft bit the lunar dust pretty violently, falling faster than 3,700 mph.\n\nNASA's GRAIL moon mission was a novel Discovery-class flight designed to answer a very specific question: What can the moon's gravitational field reveal about the internal structure of the moon?\n\nThe twin probes, which each weighed 446 pounds (202 kilograms), launched on Sept. 20, 2011 atop a Delta II rocket. They entered orbit at the turn of the year, with the first probe Ebb arriving in lunar orbit on Dec. 31, 2011 while its Flow partner followed 25 hours later on Jan. 2, 2012."
+  },
+  {
+    "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+    "link": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+    "slug": "astronomer-searches-for-true-source-of-biblical-star-of-bethlehem-in-study-of-1-5-billion-orbits-92fe1c6d",
+    "pubDate": "Thu, 17 Dec 2026 21:11:41 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/ZhTyj8UwVHFofXbkUY7YCm-2000-80.jpg",
+    "isReal": true,
+    "summary": "No known comet, planet or other celestial object could have moved across the night sky before suddenly stopping like the Star of Bethlehem did in the Bible's Gospel of Matthew, an …",
+    "excerpt": "No known comet, planet or other celestial object could have moved across the night sky before suddenly stopping like the Star of Bethlehem did in the Bible's Gospel of Matthew, an astronomer argues in a new study.Rather than being an eyewitness observation, the famous Christmas Star was probably a literary motif used by the Gospel's author to signal divine favor, like guiding lights mentioned in older Greek, Roman and Hebrew traditions, according to the study, which analyzed simulations of more than 1.5 billion orbits and ancient Greek texts.However, other experts criticized the paper, saying its interpretation was too literal and its methodology was flawed.For centuries, astronomers and historians have tried to match the biblical Star of Bethlehem to real events in the sky that took place between 12 B.C. and 1 B.C. Suspected phenomena include a comet, a rare \"triple conjunction\" of…",
+    "preview": "No known comet, planet or other celestial object could have moved across the night sky before suddenly stopping like the Star of Bethlehem did in the Bible's Gospel of Matthew, an astronomer argues in a new study.\n\nRather than being an eyewitness observation, the famous Christmas Star was probably a literary motif used by the Gospel's author to signal divine favor, like guiding lights mentioned in older Greek, Roman and Hebrew traditions, according to the study, which analyzed simulations of more than 1.5 billion orbits and ancient Greek texts.\n\nHowever, other experts criticized the paper, saying its interpretation was too literal and its methodology was flawed.\n\nFor centuries, astronomers and historians have tried to match the biblical Star of Bethlehem to real events in the sky that took place between 12 B.C. and 1 B.C. Suspected phenomena include a comet, a rare \"triple conjunction\" of Jupiter and Saturn, or an exploding star. But all interpretations have struggled to explain how a natural object could first lead travelers and then stop over a specific place, as described in the Gospel.\n\n\"The physics shows that no natural object can do what the text literally says, and the language [of the Bible story] shows that the legendary narrative reading is the right one,\" the study's sole author, Aaron Adair, a physicist and historian at MIT, told Live Science. \"Neither result depends on the other, and they point the same way.\"\n\nThe study was published Thursday (Dec. 17) in the journal npj Heritage Science."
+  },
+  {
+    "title": "Celebrate the holidays with this nanoscale Christmas tree",
+    "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+    "slug": "celebrate-the-holidays-with-this-nanoscale-christmas-tree-d8c95f32",
+    "pubDate": "Thu, 17 Dec 2026 20:51:14 +0000",
+    "category": "Nanotech",
+    "sourceName": "Ars Technica",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+    "isReal": true,
+    "summary": "Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure \"Christmascene,\" and even…",
+    "excerpt": "Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure \"Christmascene,\" and even put together a festive holiday video set to \"Carol of the Bells,\" simulating the molecule's quantum states and assigning colors to replicate holiday lights. It all started a year ago, when Joao Henriques and Joaquín Fernández-Rossier—both researchers at the International Iberian Nanotechnology Laboratory in Portugal—designed a Christmas card inspired by nanographenes (fragments of graphene just a few nanometers in size), drawing rings of carbon atoms in the shape of a Christmas tree. The next step was to fabricate the actual molecule. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics, and Empa synthesized a molecular precursor and deposited it onto a metallic nano-surface, then…"
+  },
+  {
+    "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
+    "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
+    "slug": "tiny-nanowires-pave-the-way-for-ultrasensitive-infrared-imaging-762628fd",
+    "pubDate": "Thu, 17 Dec 2026 15:40:06 EST",
+    "category": "Nanotech",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/tiny-nanowires-pave-th.jpg",
+    "isReal": true,
+    "summary": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared …",
+    "excerpt": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical communications.",
+    "preview": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical communications.\n\nShort-wave infrared (SWIR) light is invisible to the human eye but plays an important role in technologies ranging from optical and quantum communications to night vision and biomedical imaging. For the first time, the device demonstrates single-photon-level sensitivity at a noncryogenic temperature by detecting 6.5 pW (two photons per pulse at 20 MHz) at 223 K and 118.1 pW at 300 K under self-powered operation.\n\nThe research, led by TMOS Ph.D. student Kosala Dhanawansha at ANU, has been published in Advanced Functional Materials.\n\nNanowires are extremely thin structures with diameters thousands of times smaller than the width of a human hair."
+  },
+  {
+    "title": "Seeing empty electronic states more clearly than ever",
+    "link": "https://phys.org/news/2026-12-electronic-states.html",
+    "slug": "seeing-empty-electronic-states-more-clearly-than-ever-102dcd8c",
+    "pubDate": "Thu, 17 Dec 2026 14:40:01 EST",
+    "category": "Astrophysics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/seeing-empty-electroni-1.jpg",
+    "isReal": true,
+    "summary": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic struct…",
+    "excerpt": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it conducts electricity, absorbs light and accepts electrons, providing insight into its suitability for applications such as solar cells, sensors and electronic devices.",
+    "preview": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it conducts electricity, absorbs light and accepts electrons, providing insight into its suitability for applications such as solar cells, sensors and electronic devices.\n\nScientists probe these states using inverse photoelectron spectroscopy (IPES). The technique directs electrons with controlled energies toward a material. When the electrons enter unoccupied electronic states, photons are emitted. By measuring these photons, researchers can determine the energies of otherwise empty electronic states. Conventional systems typically achieve an energy resolution of only 400–500 meV.\n\nIn a study led by Professor Hiroyuki Yoshida of the Graduate School of Engineering, Chiba University, Japan, researchers developed an improved low-energy inverse photoelectron spectroscopy (LEIPS) apparatus that achieves an energy resolution of 98 meV. The research team also included Dr. François C. Bocquet, Professor Dr. F. Stefan Tautz and Professor Dr. Harald Ibach, all from the Peter Grünberg Institute, Germany. The findings of the study were published in the journal Review of Scientific Instruments on Nov. 17, 2026."
+  },
+  {
+    "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
+    "link": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
+    "slug": "gpu-accelerated-3d-simulator-models-complex-underground-fluid-flow-in-just-over-10-minutes-39ff0b99",
+    "pubDate": "Thu, 17 Dec 2026 14:20:04 EST",
+    "category": "Condensed Matter",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/gpu-accelerated-3d-sim.jpg",
+    "isReal": true,
+    "summary": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smo…",
+    "excerpt": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow, branching pathways that allow it to flow more rapidly toward production wells while leaving large amounts of oil behind.",
+    "preview": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow, branching pathways that allow it to flow more rapidly toward production wells while leaving large amounts of oil behind.\n\nUnderstanding this behavior, known as viscous fingering, is important for predicting how efficiently injected fluids can displace existing ones in underground rock formations. This instability directly affects industries such as oil and gas production and underground gas storage.\n\nDespite decades of research, predicting viscous fingering in three dimensions remains difficult, as it involves complex interactions between fluid mobility, local pressure redistribution and the evolution of flow pathways. Capturing these interactions through detailed simulations may help scientists develop a more comprehensive understanding of them, but conventional reservoir simulators use a fluid equation rather than a computational fluid dynamics (CFD) approach and typically rely on coarse grids—often just thousands of cells—that blur individual fingers. Conversely, high-resolution fluid simulations can resolve fine flow structures, yet they are often computationally prohibitive or lack direct integration with reservoir engineering mobility models."
+  },
+  {
+    "title": "A century of quantum spin: From probing protons to searching for dark matter",
+    "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
+    "slug": "a-century-of-quantum-spin-from-probing-protons-to-searching-for-dark-matter-b4734f81",
+    "pubDate": "Thu, 17 Dec 2026 14:20:01 EST",
+    "category": "Quantum Physics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/physicists-explore-how.jpg",
+    "isReal": true,
+    "summary": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools…",
+    "excerpt": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the journal Science Advances, they explore how spin is helping answer some of the field's most important unanswered questions.",
+    "preview": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the journal Science Advances, they explore how spin is helping answer some of the field's most important unanswered questions.\n\nSpin, a fundamental property of particles such as electrons, protons and neutrons, helps scientists investigate how matter is organized, how forces operate and how the universe evolved. In an invited article for Science Advances, Jinfeng Liao, a professor of physics in the College of Arts and Sciences at IU Bloomington, examines how spin reveals the inner workings of the strong force that binds matter together.\n\nIn another invited article, Provost Professor of Physics W. Michael Snow explores how spin serves as a precision tool for testing the laws of physics and searching for new phenomena, including clues about dark matter and the fundamental nature of spacetime.\n\nResearchers rely on spin to understand how matter acquires its properties and how the fundamental forces operate. Crucially, studying spin also helps scientists grasp where current theories may point toward new physics.\n\nWhat began as an explanation for puzzling observations in atomic physics 100 years ago has today become one of the most productive ideas in modern science, influencing fields ranging from nuclear and particle physics to quantum computing."
+  },
+  {
+    "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
+    "link": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+    "slug": "physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-it-s-8-times-bigger-than-the-last-one-9515475c",
+    "pubDate": "Thu, 17 Dec 2026 18:54:19 +0000",
+    "category": "High Energy",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/FKKAPs9vkJXSorQfHJdcbn-2560-80.jpg",
+    "isReal": true,
+    "summary": "A proposed giant \"ghost particle\" observatory is one step closer to being built deep beneath the ice at the South Pole thanks to a new grant. The observatory will advance Nobel Pri…",
+    "excerpt": "A proposed giant \"ghost particle\" observatory is one step closer to being built deep beneath the ice at the South Pole thanks to a new grant. The observatory will advance Nobel Prize-winning research into high-energy particles called neutrinos, nicknamed \"ghost particles\" for their near-masslessness. These elusive particles are forged during star explosions and other violent cosmic processes, and offer scientists a window into the distant universe. For 15 years, researchers have been using the existing IceCube observatory to study high-energy neutrinos at the South Pole. The pioneering observatory is made up of thousands of light sensors, which detect traces of neutrinos inside a giant cubic kilometer (0.2 cubic miles) of pristine Antarctic ice.The U.S. National Science Foundation (NSF) has now awarded a $17 million grant for the planning of IceCube's next-generation successor, dubbed…",
+    "preview": "A proposed giant \"ghost particle\" observatory is one step closer to being built deep beneath the ice at the South Pole thanks to a new grant.\n\nThe observatory will advance Nobel Prize-winning research into high-energy particles called neutrinos, nicknamed \"ghost particles\" for their near-masslessness. These elusive particles are forged during star explosions and other violent cosmic processes, and offer scientists a window into the distant universe.\n\nFor 15 years, researchers have been using the existing IceCube observatory to study high-energy neutrinos at the South Pole. The pioneering observatory is made up of thousands of light sensors, which detect traces of neutrinos inside a giant cubic kilometer (0.2 cubic miles) of pristine Antarctic ice.\n\nThe U.S. National Science Foundation (NSF) has now awarded a $17 million grant for the planning of IceCube's next-generation successor, dubbed \"IceCube-Gen2,\" according to a statement released by the University of Maryland, a key beneficiary of the grant. The university is one of many working on the IceCube-Gen2 collaboration, headquartered at the University of Wisconsin–Madison, which operates the IceCube observatory.\n\nIf the grant-funded plans are approved, researchers will get to work on the actual building of IceCube-Gen2, which is expected to take about 10 years and cost around $500 million in total."
+  },
+  {
+    "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
+    "link": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
+    "slug": "scanning-tunneling-microscopy-reveals-quadruple-spin-texture-locking-in-an-altermagnet-b48a25c5",
+    "pubDate": "Thu, 17 Dec 2026 13:30:02 EST",
+    "category": "Quantum Physics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/scanning-tunneling-mic.jpg",
+    "isReal": true,
+    "summary": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Natur…",
+    "excerpt": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the exploration of fundamental quantum phenomena. A News and Views was also published in Nature.",
+    "preview": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the exploration of fundamental quantum phenomena. A News and Views was also published in Nature.\n\nBefore the discovery of altermagnets, magnets were generally thought to be either ferromagnetic or antiferromagnetic. Electron spin is a property of an electron that gives it a tiny magnetic dipole moment. In ferromagnets, electron spins align in the same direction, creating a strong net magnetic field. In antiferromagnets, the electron spins point in opposite directions and cancel out, leaving no net magnetic field and usually no spin splitting in the electronic bands.\n\nAltermagnets, on the other hand, have opposing spins that cancel out overall, but electronic bands within the crystal lattice have strong spin polarization that flips in direction across the material's energy bands. This arrangement makes altermagnets valuable for applications like spintronics because they don't have the stray fields that can cause unwanted interactions.\n\nIn one type of altermagnet—called a d-wave altermagnet—the favored spin flips between two perpendicular directions in the crystal. Previous studies reported momentum-dependent spin splitting in several candidate altermagnets. Some microscopy studies had also reported spin-sensitive patterns in d-wave compounds. However, the defining link between spin and crystal symmetry is hard to see directly."
+  },
+  {
+    "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+    "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+    "slug": "powerful-ariane-6-rocket-launching-european-weather-satellite-to-orbit-today-watch-it-live-4a53d0b8",
+    "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/oWM29BHfjZMESxoHb6Cem9-2000-80.jpg",
+    "isReal": true,
+    "summary": "Update for 7:40 p.m. ET on Dec. 17: Today's planned Ariane 6 launch was scrubbed due to an apparent range issue. Arianespace did not immediately announce a new target date.Europe's…",
+    "excerpt": "Update for 7:40 p.m. ET on Dec. 17: Today's planned Ariane 6 launch was scrubbed due to an apparent range issue. Arianespace did not immediately announce a new target date.Europe's Ariane 6 heavy-lifter will take to the skies this evening (Dec. 17), and you can watch the action live.An Ariane 6 is scheduled to launch Metop-SGB1, a European weather satellite, from Europe's Spaceport in Kourou, French Guiana today at 7:36 p.m. EST (9:36 p.m. local Kourou time; 0036 GMT on Dec. 18).Watch it live here at Space.com, courtesy of Arianespace, the French company that operates the Ariane 6.The mission patch for Arianespace's VA272 mission, which is scheduled to launch on Dec. 17, 2026. (Image credit: Arianespace)Metop-SGB1 is part of Europe's EPS-SG (EUMETSAT Polar System — Second Generation) program, which aims to improve weather and climate observations and forecasts for Europe and the rest of…",
+    "preview": "Update for 7:40 p.m. ET on Dec. 17: Today's planned Ariane 6 launch was scrubbed due to an apparent range issue. Arianespace did not immediately announce a new target date.\n\nEurope's Ariane 6 heavy-lifter will take to the skies this evening (Dec. 17), and you can watch the action live.\n\nAn Ariane 6 is scheduled to launch Metop-SGB1, a European weather satellite, from Europe's Spaceport in Kourou, French Guiana today at 7:36 p.m. EST (9:36 p.m. local Kourou time; 0036 GMT on Dec. 18).\n\nWatch it live here at Space.com, courtesy of Arianespace, the French company that operates the Ariane 6.\n\nMetop-SGB1 is part of Europe's EPS-SG (EUMETSAT Polar System — Second Generation) program, which aims to improve weather and climate observations and forecasts for Europe and the rest of the world. (EUMETSAT — the European Organisation for the Exploitation of Meteorological Satellites — is an international agency that operates Earth-observation satellites.)"
+  },
+  {
+    "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
+    "link": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+    "slug": "nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours-298dd514",
+    "pubDate": "Thu, 17 Dec 2026 17:07:04 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/LnQwKGuqBAqMfw9mJkfU7g-1920-80.jpg",
+    "isReal": true,
+    "summary": "A fusion energy company in China claims to have set a new world record for how long a superhot fusion plasma can be stably maintained — potentially inching the world closer to gain…",
+    "excerpt": "A fusion energy company in China claims to have set a new world record for how long a superhot fusion plasma can be stably maintained — potentially inching the world closer to gaining a near limitless source of clean energy.On Dec. 11, Energy Singularity announced that its HH70 tokamak fusion reactor sustained a steady-state fusion plasma for 19,835 seconds, or about 5.5 hours, smashing the previous record of 18,974 seconds set by Japan's TRIAM-1M reactor in 2003. Nuclear fusion uses the same process as the sun to generate energy. It involves smashing together two atoms with such force that they fuse to form a single, larger atom, releasing huge amounts of energy in the process. Like nuclear fission — the reaction used for nuclear energy generation today, which splits atoms apart — fusion is considered a \"clean\" energy because it doesn't release carbon dioxide into the atmosphere, like…",
+    "preview": "A fusion energy company in China claims to have set a new world record for how long a superhot fusion plasma can be stably maintained — potentially inching the world closer to gaining a near limitless source of clean energy.\n\nOn Dec. 11, Energy Singularity announced that its HH70 tokamak fusion reactor sustained a steady-state fusion plasma for 19,835 seconds, or about 5.5 hours, smashing the previous record of 18,974 seconds set by Japan's TRIAM-1M reactor in 2003.\n\nNuclear fusion uses the same process as the sun to generate energy. It involves smashing together two atoms with such force that they fuse to form a single, larger atom, releasing huge amounts of energy in the process.\n\nLike nuclear fission — the reaction used for nuclear energy generation today, which splits atoms apart — fusion is considered a \"clean\" energy because it doesn't release carbon dioxide into the atmosphere, like fossil fuels do. However, fusion also has advantages over fission because it does not create long-lived radioactive waste and it's a much more fragile process, so fusion reactors cannot cause nuclear meltdowns, according to the International Atomic Energy Agency.\n\nBut fusion has a problem: To mimic a process that happens at the center of the sun, fusion requires vast amounts of energy to achieve the required temperatures and pressures for the reaction to take place."
+  },
+  {
+    "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
+    "link": "https://www.livescience.com/physics-mathematics/what-if-the-fundamental-constants-of-the-universe-arent-constant-nuclear-clocks-could-detect-tiny-changes-set-to-unravel-reality",
+    "slug": "what-if-the-fundamental-constants-of-the-universe-aren-t-constant-nuclear-clocks-could-detect-tiny-changes-set-to-unravel-reality-8414a8c7",
+    "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/wBS4nb4zP2HzBMBzyWamfg-2000-80.jpg",
+    "isReal": true,
+    "summary": "Every second, the universe is expanding. The distances between galaxies are stretching, accelerating outward through space as time marches on. Yet the fundamental constants that go…",
+    "excerpt": "Every second, the universe is expanding. The distances between galaxies are stretching, accelerating outward through space as time marches on. Yet the fundamental constants that govern the universe appear to have remained the same since its inception.If these laws did change, even by minuscule amounts, reality could morph into something completely unrecognizable: Atoms could blur into quantum static, transform into ionized soup or unravel entirely. Objects might diffract like water waves, and cause and effect would lag across space, your feet aging faster than your head. Or reality could break entirely, collapsing into nothingness in a terrifying instant. Yet what baffles scientists is that our best theories cannot explain why nature's constants took on such rigid rules in the first place, or if they could change as the universe evolves. Some think a new realm of physics lives at the…",
+    "preview": "Every second, the universe is expanding. The distances between galaxies are stretching, accelerating outward through space as time marches on. Yet the fundamental constants that govern the universe appear to have remained the same since its inception.\n\nIf these laws did change, even by minuscule amounts, reality could morph into something completely unrecognizable: Atoms could blur into quantum static, transform into ionized soup or unravel entirely. Objects might diffract like water waves, and cause and effect would lag across space, your feet aging faster than your head. Or reality could break entirely, collapsing into nothingness in a terrifying instant.\n\nYet what baffles scientists is that our best theories cannot explain why nature's constants took on such rigid rules in the first place, or if they could change as the universe evolves. Some think a new realm of physics lives at the frontier of this contradiction.\n\nNow, a new clock whose ticks are based on the ultraprecise energy fluctuations within an atom's nucleus could help unravel the mystery.\n\n\"The theory of relativity is based on the fact that the speed of light is constant and that it's the same everywhere in the universe,\" Ekkehard Peik, a physicist at the Max Planck-RIKEN-PTB Center for Time, Constants and Fundamental Symmetries, told Live Science.\n\nSimilarly, quantum mechanics rests upon the assumption that Planck's constant, which sets the scale for quantized angular momentum, does not change. Equally, the gravitational constant G, which is used to describe the strength of gravity, remains the same everywhere."
+  },
+  {
+    "title": "Was the Star of Bethlehem real? A physicist rules out popular astronomical explanations",
+    "link": "https://www.scientificamerican.com/article/was-the-star-of-bethlehem-real-a-physicist-rules-out-popular-astronomical-explanations/",
+    "slug": "was-the-star-of-bethlehem-real-a-physicist-rules-out-popular-astronomical-explanations-263b494c",
+    "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Scientific American",
+    "image": "https://static.scientificamerican.com/dam/asset/5af30744-a97c-4ae2-8397-2b9251f97166/Star-of-Bethlehem.jpg?m=1797527232.244&w=1200",
+    "isReal": true,
+    "summary": "Millions of simulations suggest the description of the star in the Gospel of Matthew would be physically impossible",
+    "excerpt": "Millions of simulations suggest the description of the star in the Gospel of Matthew would be physically impossible",
+    "preview": "Was the Star of Bethlehem real? A physicist rules out popular astronomical explanations\n\nMillions of simulations suggest the description of the star in the Gospel of Matthew would be physically impossible\n\n’Tis the season to be jolly and for astronomers to once again try to explain whether the Bible’s Star of Bethlehem has any evidence behind it. At least according to one physicist, it doesn’t.\n\nAccording to the Bible’s Gospel of Matthew, wise men spotted a particularly bright star, which led them to believe the King of the Jews had been born. They then followed the star to Bethlehem meet the baby, Jesus, and his mother, Mary.\n\nOver the years, various scientists have, proposed their own pet theories as to the “true” origins of the Star of Bethlehem. Some theorized it was a planetary conjunction—perhaps Jupiter and Saturn passing each other in the night sky and thus appearing as one big star. Others, backed by contemporary records, have suggested it may have been a comet.\n\nIf you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today."
+  },
+  {
+    "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
+    "link": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure",
+    "slug": "new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure-8e3913db",
+    "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
+    "category": "Robotics",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/2w8AJbvZWQcfFK9D7qx3kZ-1920-80.png",
+    "isReal": true,
+    "summary": "Scientists create a soft robotic heart that mimics one of the most common and least understood forms of heart failure — heart failure with preserved ejection fraction, or HFpEF. Wa…",
+    "excerpt": "Scientists create a soft robotic heart that mimics one of the most common and least understood forms of heart failure — heart failure with preserved ejection fraction, or HFpEF. Watch the video to find out more.Want to see more videos from Live Science?If you liked what you watched, there are plenty more Live Science videos on YouTube, Instagram and TikTok, so head on over and subscribe to get the latest videos as soon as they drop."
+  },
+  {
+    "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+    "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+    "slug": "satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026-b8a36c33",
+    "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/oEZcncuhQxqahB7wbT8MDH-1920-80.png",
+    "isReal": true,
+    "summary": "Satellite imagery of wildfires across southeast Santarém, Brazil. (Image credit: NASA Earth Observatory / Lauren Dauphin)Satellites hunting for secret wildfires in the Amazon have …",
+    "excerpt": "Satellite imagery of wildfires across southeast Santarém, Brazil. (Image credit: NASA Earth Observatory / Lauren Dauphin)Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest. What is it? NASA scientists are now using satellites to hunt for \"hidden\" wildfires in the Amazon — blazes that are relatively small or cool and are therefore tough to see from above. In this image captured by the Operational Land Imager instrument (OLI) aboard NASA's Landsat 9 satellite, we can see both active and what are known as \"candidate\" fires across southeast Santarém, Brazil. Many of these blazes were first detected by a different instrument — VIIRS (Visible Infrared Imaging Radiometer Suite), which currently flies on the weather satellites NOAA-20 and NOAA-21, and was on the recently deorbited Suomi NPP spacecraft as well.This region saw severe fires…"
+  },
+  {
+    "title": "Nuclear clockmakers: meet the winners of the Physics World Breakthrough of the Year",
+    "link": "https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/",
+    "slug": "nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year-8352edfc",
+    "pubDate": "Thu, 17 Dec 2026 14:52:10 +0000",
+    "category": "Nuclear Physics",
+    "sourceName": "Physics World",
+    "image": "https://physicsworld.com/wp-content/uploads/2026/12/10-12-26-nuclear-clock.jpg",
+    "isReal": true,
+    "summary": "This podcast features the leaders of the two independent teams that share the 2026 Physics World Breakthrough of the Year award for creating the first nuclear clocks. They are Ekke…",
+    "excerpt": "This podcast features the leaders of the two independent teams that share the 2026 Physics World Breakthrough of the Year award for creating the first nuclear clocks. They are Ekkehard Peik at the German metrology lab PTB and Thorsten Schumm at Austria’s TU Wien, who led a team based in Europe; and Shiqian Ding at Tsinghua University, who led a team in China. Creating a nuclear clock is a scientific and technological tour de force, and we talk about the spectroscopic, laser and materials challenges that had to be overcome to create the instruments. My guests also look to the future and talk about applications of nuclear clocks – including as probes of physics beyond the Standard Model. This episode is supported by SmarAct – your partner for high-precision positioning, metrology and automation solutions. From quantum technologies to advanced metrology, SmarAct’s compact systems enable…"
+  },
+  {
+    "title": "Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year",
+    "link": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+    "slug": "builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year-341a6f0f",
+    "pubDate": "Thu, 17 Dec 2026 14:50:31 +0000",
+    "category": "Nuclear Physics",
+    "sourceName": "Physics World",
+    "image": "https://physicsworld.com/wp-content/uploads/2026/12/17-12-2026-pw-breakthrough-oty-featured-2026.png",
+    "isReal": true,
+    "summary": "\"&lt;strong&gt;Nuclear clock&lt;\\/strong&gt; The thorium crystal and laser beam used in the experiment at TU Wien. (Courtesy: TU Wien)\"Nuclear clock The thorium crystal and laser b…",
+    "excerpt": "\"&lt;strong&gt;Nuclear clock&lt;\\/strong&gt; The thorium crystal and laser beam used in the experiment at TU Wien. (Courtesy: TU Wien)\"Nuclear clock The thorium crystal and laser beam used in the experiment at TU Wien. (Courtesy: TU Wien) The Physics World 2026 Breakthrough of the Year is awarded to two independent teams for creating the first nuclear clocks. One team is based in Germany, Austria and Czechia and led by Ekkehard Peik at the German metrology lab PTB and Thorsten Schumm at TU Wien. The other is based in China and led by Shiqian Ding at Tsinghua University. The clocks are the culmination of 23 years of work and open the door to a new way of timekeeping. They also provide new ways to probe the nucleus and search for physics beyond the Standard Model. Like atomic clocks, the nuclear clocks work by locking the frequency of a laser onto the frequency of the electromagnetic…",
+    "preview": "The Physics World 2026 Breakthrough of the Year is awarded to two independent teams for creating the first nuclear clocks. One team is based in Germany, Austria and Czechia and led by Ekkehard Peik at the German metrology lab PTB and Thorsten Schumm at TU Wien. The other is based in China and led by Shiqian Ding at Tsinghua University.\n\nThe clocks are the culmination of 23 years of work and open the door to a new way of timekeeping. They also provide new ways to probe the nucleus and search for physics beyond the Standard Model.\n\nLike atomic clocks, the nuclear clocks work by locking the frequency of a laser onto the frequency of the electromagnetic radiation absorbed and emitted during a specific transition between two quantum states. The result is a very precise frequency standard that can be used to keep time.\n\nIn an atomic clock, the quantum states are associated with the electron orbitals, whereas the quantum states of a nuclear clock are defined by the configurations of the nucleus’ constituent protons and neutrons.\n\nAs a result, nuclear clocks could offer two important benefits over atomic clocks. The first is that nuclear transitions tend to occur at higher frequencies that atomic transitions, which means that nuclear clocks have the potential to be more accurate. But there is a downside to this because most nuclear transitions involve electromagnetic radiation that is too high frequency to be created in a laser."
+  },
+  {
+    "title": "New research shows quantum contextuality on large scale",
+    "link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+    "slug": "new-research-shows-quantum-contextuality-on-large-scale-8fabfe5a",
+    "pubDate": "Thu, 17 Dec 2026 09:40:03 EST",
+    "category": "Quantum Physics",
+    "sourceName": "Phys.org",
+    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/quantum-contextuality.jpg",
+    "isReal": true,
+    "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quan…",
+    "excerpt": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assign fixed, preexisting values to everything you might measure.",
+    "preview": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assign fixed, preexisting values to everything you might measure.\n\nWhat a measurement yields can depend on which other compatible measurements you make alongside it (i.e., on its context). The property called quantum contextuality is arguably the strangest feature of quantum mechanics.\n\n\"Contextuality is a fundamental property of quantum mechanics, which is distinct from entanglement. To the best of my knowledge, this is the largest-scale test of quantum contextuality (in terms of the number of independent observables measured) that has ever been performed,\" said Vir Bulchandani, an assistant professor of physics and astronomy at Rice University and a co-author of a recent study published in Science that demonstrates contextuality in a large system. \"These results clearly demonstrate how current quantum computers are pushing the boundaries of experimental quantum physics.\""
+  },
+  {
+    "title": "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
+    "link": "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
+    "slug": "quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances-4a30a888",
+    "pubDate": "Thu, 17 Dec 2026 13:00:24 +0000",
+    "category": "Quantum Physics",
+    "sourceName": "Physics World",
+    "image": "https://physicsworld.com/wp-content/uploads/2026/12/quantum-security-690087028-shutterstock-jijomathaidesigners.jpg",
+    "isReal": true,
+    "summary": "A group of nine European quantum-cryptography firms have released a joint statement urging the rapid implementation of quantum-communication protocols. The move comes following war…",
+    "excerpt": "A group of nine European quantum-cryptography firms have released a joint statement urging the rapid implementation of quantum-communication protocols. The move comes following warnings that AI could soon lead to the hacking of the current cryptography protocols used to encrypt modern communications and digital infrastructure. The companies include QTI and ThinkQuantum from Italy, zerothird and qtlabs from Austria, as well as Celare Quantum Communications (Denmark), Falqon Systems (the Netherlands), KEEQuant (Germany), KETS Quantum Security (UK) and Luxquanta (Spain). The move is in response to a statement released on 2 December by the US National Security Agency (NSA) and Cybersecurity and Infrastructure Security Agency (CISA), which was supported by nine major tech and AI companies, including OpenAI, Anthropic, Google and Apple. Although the US agencies say that even the most…",
+    "preview": "A group of nine European quantum-cryptography firms have released a joint statement urging the rapid implementation of quantum-communication protocols. The move comes following warnings that AI could soon lead to the hacking of the current cryptography protocols used to encrypt modern communications and digital infrastructure.\n\nThe companies include QTI and ThinkQuantum from Italy, zerothird and qtlabs from Austria, as well as Celare Quantum Communications (Denmark), Falqon Systems (the Netherlands), KEEQuant (Germany), KETS Quantum Security (UK) and Luxquanta (Spain).\n\nThe move is in response to a statement released on 2 December by the US National Security Agency (NSA) and Cybersecurity and Infrastructure Security Agency (CISA), which was supported by nine major tech and AI companies, including OpenAI, Anthropic, Google and Apple.\n\nAlthough the US agencies say that even the most state-of-the-art AI models are not an imminent threat, their statement calls on industries and governments to take immediate action in upgrading their most critical digital infrastructure.\n\nFailing to do so, it warned, could lead to companies being attacked by adversaries who “harvest now, decrypt later”. In other words, currently encrypted data could be intercepted and stored – but later be decrypted by advanced AI models or future quantum computers."
+  },
+  {
+    "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+    "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+    "slug": "ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss-6aae7d55",
+    "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/tBn34pVNTQNbrWL7FNseHd-2560-80.jpg",
+    "isReal": true,
+    "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi.That flight, known as Starliner-1, will send an uncrewed Starliner toward the International Space…",
+    "excerpt": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi.That flight, known as Starliner-1, will send an uncrewed Starliner toward the International Space Station (ISS) atop a United Launch Alliance (ULA) Atlas V rocket from Cape Canaveral Space Force Station in Florida. And that Atlas V is now starting to take shape.The rocket's first-stage booster has already been transferred to the pad area from Cape Canaveral's Advanced Spaceflight Operations Center. But there's still considerable work to do.\"Over the next month, teams will stack the rocket’s dual-engine Centaur upper stage, its two solid boosters, and perform a series of tests before Boeing’s Starliner spacecraft is installed onto the rocket,\" NASA officials said in an update on Dec. 14.Boeing spent 14 years designing and developing the Starliner spacecraft as its premier reusable spacecraft to carry…"
+  },
+  {
+    "title": "NASA telescope discovers a record-breaking pair of black holes in the early universe",
+    "link": "https://www.livescience.com/space/black-holes/nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe",
+    "slug": "nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe-e34e824a",
+    "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Live Science",
+    "image": "https://cdn.mos.cms.futurecdn.net/hM8JcRXYrycENPTHQzHL8L-2000-80.jpg",
+    "isReal": true,
+    "summary": "Astronomers have confirmed a record-breaking pair of supermassive black holes in the ancient universe, separated by the shortest distance ever seen in a black hole pair in such an …",
+    "excerpt": "Astronomers have confirmed a record-breaking pair of supermassive black holes in the ancient universe, separated by the shortest distance ever seen in a black hole pair in such an early epoch.The two behemoths are a mere 570 light-years apart and date back to when the universe was just 2 billion years old, or less than 15% its current age. They may be dancing around each other following a merger between their host galaxies, according to a pair of studies published Dec. 9 — one in The Astrophysical Journal and one in The Astrophysical Journal Letters.\"Finding these very close supermassive black holes in the young universe is vital,\" Dan Schwartz, an astrophysicist at the Harvard and Smithsonian Center for Astrophysics (CfA) who co-authored both studies, said in a statement. \"It gives us clues about how quickly these black holes and the galaxies they inhabit grew, and how they interacted…",
+    "preview": "Astronomers have confirmed a record-breaking pair of supermassive black holes in the ancient universe, separated by the shortest distance ever seen in a black hole pair in such an early epoch.\n\nThe two behemoths are a mere 570 light-years apart and date back to when the universe was just 2 billion years old, or less than 15% its current age. They may be dancing around each other following a merger between their host galaxies, according to a pair of studies published Dec. 9 — one in The Astrophysical Journal and one in The Astrophysical Journal Letters.\n\n\"Finding these very close supermassive black holes in the young universe is vital,\" Dan Schwartz, an astrophysicist at the Harvard and Smithsonian Center for Astrophysics (CfA) who co-authored both studies, said in a statement. \"It gives us clues about how quickly these black holes and the galaxies they inhabit grew, and how they interacted with each other.\"\n\nMost large galaxies (including ours) have a single supermassive black hole at their center. Scientists have also spotted pairs of these giants that crowd close to each other in the modern universe. But the pair in the system MG B2016+112 has the smallest separation spotted so far in the early universe. For comparison, the nearest confirmed supermassive black hole to the Milky Way lies at the center of the Andromeda galaxy, some 2.5 million light-years from Earth."
+  },
+  {
+    "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+    "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+    "slug": "astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star-4a56cfb7",
+    "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+    "category": "Astrophysics",
+    "sourceName": "Space.com",
+    "image": "https://cdn.mos.cms.futurecdn.net/xtdRAUoA2xRPfvnqZxvpcf-2000-80.png",
+    "isReal": true,
+    "summary": "Astronomers have discovered the first-ever pairing of dead star and failed star twins. Such binary systems have long been theorized to exist but have proved elusive. The dead star …",
+    "excerpt": "Astronomers have discovered the first-ever pairing of dead star and failed star twins. Such binary systems have long been theorized to exist but have proved elusive. The dead star in the system, V3101 Cyg, is a white dwarf, the type of stellar remnant that is formed when a sun-sized star runs out of the fuel for nuclear fusion and collapses, just as the sun will in around 5 billion years. Its failed star companion is a brown dwarf, an object that forms like a star but fails to gather enough mass to trigger the fusion of hydrogen to helium in its core, the process that defines what a star is. The team behind the discovery that V3101 Cyg is composed of a white dwarf and a brown dwarf theorizes that despite their differences - one died, one never \"lived\" - they were born from the same collapsing cloud of gas and dust. And that's confirmation of a decades-old theory.\"This is the first…",
+    "preview": "Astronomers have discovered the first-ever pairing of dead star and failed star twins. Such binary systems have long been theorized to exist but have proved elusive.\n\nThe dead star in the system, V3101 Cyg, is a white dwarf, the type of stellar remnant that is formed when a sun-sized star runs out of the fuel for nuclear fusion and collapses, just as the sun will in around 5 billion years. Its failed star companion is a brown dwarf, an object that forms like a star but fails to gather enough mass to trigger the fusion of hydrogen to helium in its core, the process that defines what a star is.\n\nThe team behind the discovery that V3101 Cyg is composed of a white dwarf and a brown dwarf theorizes that despite their differences - one died, one never \"lived\" - they were born from the same collapsing cloud of gas and dust. And that's confirmation of a decades-old theory.\n\n\"This is the first system where we can say with confidence that the white dwarf / brown dwarf pair was born as a duo, rather than evolving into that arrangement over billions of years,\" team leader Sergio Ramirez said in a statement sent to Space.com via email. \"It's the confirmation we've been looking for.\""
+  },
+  {
+    "title": "Could spacetime behave like a quantum fluid?",
+    "link": "https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/",
+    "slug": "could-spacetime-behave-like-a-quantum-fluid-223f8bee",
+    "pubDate": "Thu, 17 Dec 2026 10:52:34 +0000",
+    "category": "Quantum Physics",
+    "sourceName": "Physics World",
+    "image": "https://physicsworld.com/wp-content/uploads/2026/12/quantum-gravity-concept-2447965301-shutterstock-vink-fan-1.jpg",
+    "isReal": true,
+    "summary": "Physicists once treated space and time as separate, fundamental parts of nature. Then Albert Einstein’s theory of general relativity united them into spacetime, a dynamic entity th…",
+    "excerpt": "Physicists once treated space and time as separate, fundamental parts of nature. Then Albert Einstein’s theory of general relativity united them into spacetime, a dynamic entity that can stretch, bend and carry gravitational waves. Today, some approaches to quantum gravity go one step further: spacetime itself may not be fundamental. Instead, what we perceive as spacetime could emerge from more basic quantum constituents. This is analogous to how a smooth fluid emerges from huge numbers of interacting atoms. Turning this conceptual idea into a controlled mathematical description, however, remains a major challenge. In particular, you need to explain not only how an average spacetime emerges, but also what happens when its underlying quantum constituents fluctuate and interact. A significant advance in this area has recently been made by researchers Andrea Calcinari, Adrià Delhom and…",
+    "preview": "Interactions between hypothetical atoms of geometry may create collective excitations that gently modulate an emerging universe’s expansion\n\nPhysicists once treated space and time as separate, fundamental parts of nature. Then Albert Einstein’s theory of general relativity united them into spacetime, a dynamic entity that can stretch, bend and carry gravitational waves. Today, some approaches to quantum gravity go one step further: spacetime itself may not be fundamental.\n\nInstead, what we perceive as spacetime could emerge from more basic quantum constituents. This is analogous to how a smooth fluid emerges from huge numbers of interacting atoms. Turning this conceptual idea into a controlled mathematical description, however, remains a major challenge. In particular, you need to explain not only how an average spacetime emerges, but also what happens when its underlying quantum constituents fluctuate and interact."
+  },
+  {
+    "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-    "slug": "spacex-launches-classified-mission-to-orbit-for-the-u-s-space-force-photos-f4d33fe0",
+    "slug": "spacex-launches-classified-mission-to-orbit-for-the-u-s-space-force-video-photos-f4d33fe0",
     "pubDate": "Thu, 17 Dec 2026 06:38:48 +0000",
     "category": "Astrophysics",
     "sourceName": "Space.com",
     "image": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-2560-80.jpg",
     "isReal": true,
     "summary": "Another day, another classified SpaceX launch from California.One of the company's Falcon 9 rockets lifted off from Vandenberg Space Force Base today (Dec. 17) at 1:19 a.m. EST (06…",
-    "excerpt": "Another day, another classified SpaceX launch from California.One of the company's Falcon 9 rockets lifted off from Vandenberg Space Force Base today (Dec. 17) at 1:19 a.m. EST (0619 GMT; 10:19 p.m. on Dec. 16 local California time), on a classified mission for the U.S. Space Force called USSF-491.It was the second secret Space Force launch for the company in the past four days, following on the heels of USSF-321, which flew from Vandenberg on Sunday night (Dec. 13). USSF-491 also continued a longer string of national security launches for SpaceX, which has now conducted 10 of them since Nov. 6.The Falcon 9's first stage rests on the deck of a drone ship after launching the USSF-491 mission on Dec. 17, 2026. (Image credit: SpaceX)We don't know what went up on USSF-491; it's a classified mission, after all. However, experts speculate that the payloads may be a batch of SpaceX Starshield…"
+    "excerpt": "Another day, another classified SpaceX launch from California.One of the company's Falcon 9 rockets lifted off from Vandenberg Space Force Base today (Dec. 17) at 1:19 a.m. EST (0619 GMT; 10:19 p.m. on Dec. 16 local California time), on a classified mission for the U.S. Space Force called USSF-491.It was the second secret Space Force launch for the company in the past four days, following on the heels of USSF-321, which flew from Vandenberg on Sunday night (Dec. 13). USSF-491 also continued a longer string of national security launches for SpaceX, which has now conducted 10 of them since Nov. 6.A SpaceX Falcon 9 rocket launches the classified USSF-491 mission for the U.S. Space Force from Vandenberg Space Force Base in California on Dec. 17, 2026. (Image credit: SpaceX)We don't know what went up on USSF-491; it's a classified mission, after all. However, experts speculate that the…"
+  },
+  {
+    "title": "A clever physics trick could capture the sunlight that solar panels miss",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+    "slug": "a-clever-physics-trick-could-capture-the-sunlight-that-solar-panels-miss-edeee244",
+    "pubDate": "Wed, 16 Dec 2026 23:21:43 EST",
+    "category": "Astrophysics",
+    "sourceName": "ScienceDaily",
+    "image": "https://www.sciencedaily.com/images/1920/electrical-guardrails-for-charge-carriers.webp",
+    "isReal": true,
+    "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a…",
+    "excerpt": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot convert into electricity.",
+    "preview": "Graphene, a remarkably thin material with exceptional electrical conductivity, could one day help harvest energy from light that conventional solar cells cannot use. Researchers at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) have developed a theoretical approach that uses a combination of magnetic fields and precisely controlled electrical voltages to separate the electrical charges produced when graphene absorbs light. Presented in the journal Physical Review Applied, the proposed technique could lead to new types of solar cells, optical sensors, and graphene-based electronic devices.\n\nConsisting of just a single layer of carbon atoms, graphene allows electrons to travel through it with remarkable ease. This property makes it an attractive material for high-speed electronics. However, efficiently converting light into electricity has proven much more difficult.\n\nWhen graphene absorbs light, electrons gain energy, leaving behind positively charged carriers known as 'holes.' To generate a useful electric current, these electrons and holes must be separated and channeled toward different electrical contacts.\n\nTraditional solar cells rely on semiconductors such as silicon, which have a property known as a bandgap that is essential to their ability to convert light into electricity. Graphene lacks this feature.\n\n\"That's why we have to come up with a different mechanism,\" says Prof. Ralf Schützhold, director of the HZDR Institute of Theoretical Physics."
   },
   {
     "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
@@ -103,19 +462,6 @@
     "preview": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium atoms thick, and stacked them into ordered structures built entirely from atoms at or just beneath the surface. Because surfaces are where catalysts work, these stacks give scientists a way to study a material's surface without interference from the interior.\n\nThe stacks also conducted electricity far better than regular cerium oxide in solid pellet form. The study, published in the Journal of the American Chemical Society, may help guide the design of improved catalysts and ion-conducting materials.\n\n\"When you make a material extremely thin, its properties can change completely. Atomically thin materials are very different from normal three-dimensional ones,\" said Eisuke Yamamoto, an assistant professor and first author at Nagoya University's Institute of Materials and Systems for Sustainability (IMaSS). \"For example, a material that does not conduct electricity can become conductive, and a material that gives off very little light can start to glow. That's what I find so interesting about these materials and why I enjoy making them.\"\n\nCerium oxide, also called ceria, can store and release oxygen, which makes it useful in catalysts, including those in the catalytic converters that clean car exhaust fumes. Most of ceria's activity as a catalyst happens at its surface."
   },
   {
-    "title": "Determining why therapeutic RNA gets trapped inside cells offers new clues to improving treatments",
-    "link": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html",
-    "slug": "determining-why-therapeutic-rna-gets-trapped-inside-cells-offers-new-clues-to-improving-treatments-10a13885",
-    "pubDate": "Wed, 16 Dec 2026 16:30:01 EST",
-    "category": "Nanotech",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/computer-simulation-of.jpg",
-    "isReal": true,
-    "summary": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior…",
-    "excerpt": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act, remains a major challenge. Lipid nanoparticles, tiny structures made of lipids that encapsulate and protect RNA, have emerged as one of the most promising solutions. Yet much of the RNA they carry remains trapped inside cells.",
-    "preview": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act, remains a major challenge. Lipid nanoparticles, tiny structures made of lipids that encapsulate and protect RNA, have emerged as one of the most promising solutions. Yet much of the RNA they carry remains trapped inside cells.\n\nResearchers at IRB Barcelona, led by Dr. Modesto Orozco, and at the École Normale Supérieure de Lyon in France, led by Dr. Paulo C. T. Souza, have now identified a molecular mechanism that could explain why this happens. Using advanced computer simulations, the team has found that the same interactions that protect RNA during transport can become an obstacle to its release inside cells. The findings are published in Nature Communications.\n\n\"Lipid nanoparticles became widely known during the COVID-19 pandemic through their use in mRNA vaccines, but their therapeutic potential extends far beyond vaccination, including treatments designed to silence genes involved in disease. One of the main limitations of these therapies is getting the RNA to where it needs to act inside the cell,\" explains Orozco, head of the Molecular Modeling and Bioinformatics Laboratory at IRB Barcelona and professor at the University of Barcelona."
-  },
-  {
     "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
     "slug": "on-this-day-in-space-dec-16-1962-nasa-launches-explorer-16-spacecraft-to-hunt-micrometeoroids-near-earth-a18c086a",
@@ -126,19 +472,6 @@
     "isReal": true,
     "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. The mission would determine how likely it would be for spacecraft to get damaged by …",
     "excerpt": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. The mission would determine how likely it would be for spacecraft to get damaged by micrometeoroids, the small space rocks and dust particles around Earth. The cylindrically shaped spacecraft measured about 6 feet long and 2 feet in diameter. It carried instruments that could detect when meteoroids hit the spacecraft and assess the resulting damage. Data from this mission helped scientists determine the size, number, distribution, and momentum of dust particles in the near-Earth environment.An artist's illustration of NASA's Explorer 16 satellite, which launched on Dec. 16, 1962 to study the micrometeoroid environment in space. (Image credit: NASA)Why it matteredWhile it may have been the 16th NASA Explorer mission, the Explorer 16 spacecraft was actually just the second probe if its kind…"
-  },
-  {
-    "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
-    "link": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
-    "slug": "frontier-supercomputer-shines-new-light-on-the-secret-to-self-heating-fusion-plasma-ca3dc501",
-    "pubDate": "Wed, 16 Dec 2026 15:40:01 EST",
-    "category": "High Energy",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/frontier-supercomputer.jpg",
-    "isReal": true,
-    "summary": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or …",
-    "excerpt": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the world's first exascale supercomputer are helping researchers find the answers.",
-    "preview": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the world's first exascale supercomputer are helping researchers find the answers.\n\nGeneral Atomics physicist Emily Belli and her team have been using the Frontier supercomputer at the Department of Energy's (DOE's) Oak Ridge National Laboratory (ORNL) to simulate deuterium-tritium (D-T) plasmas—the fuel expected to power future fusion reactors. The team's novel simulations revealed surprising new details about how energetic helium nuclei called alpha particles affect turbulence—the primary cause of heat loss in plasma.\n\n\"Our goal is to make fusion a nearly limitless, carbon-free source of electricity for the future,\" Belli said. \"For fusion to work, we need to superheat plasma to 100 million degrees Celsius—hotter than the inside of the sun—and maintain that temperature long enough for the reaction to become self-sustaining, and alpha particles are central to that goal.\"\n\nTokamaks are one of the leading concepts for future fusion reactors. Experimental tokamaks such as the recently retired Joint European Torus (JET) in the U.K. and the ITER facility under construction in France use strong magnetic fields to confine plasma in a doughnut-shaped ring. In a future reactor, the heat from the superheated plasma will be used to boil water, creating steam that drives a turbine to generate electricity."
   },
   {
     "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
@@ -152,32 +485,6 @@
     "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say. Whether you're a true early bird or couldn't possibly see yourself going to bed bef…",
     "excerpt": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say. Whether you're a true early bird or couldn't possibly see yourself going to bed before midnight, human sleep patterns are influenced by everything from our busy schedules to the internal circadian rhythms that vary across the animal kingdom. But in a new study, researchers show that lunar gravity could be playing a surprisingly big role in our sleep. Scientists have found new evidence that sleep timing \"can be predicted by the gravity changes that result from the relative positions, throughout the lunar month, of the moon, Earth and sun,\" study author Horacio de la Iglesia, a biology professor at the University of Washington, told Space.com. We know that sunlight is a major influence on how and when we sleep. Like the other animals living on planet Earth, our natural circadian rhythms follow…",
     "preview": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.\n\nWhether you're a true early bird or couldn't possibly see yourself going to bed before midnight, human sleep patterns are influenced by everything from our busy schedules to the internal circadian rhythms that vary across the animal kingdom. But in a new study, researchers show that lunar gravity could be playing a surprisingly big role in our sleep.\n\nScientists have found new evidence that sleep timing \"can be predicted by the gravity changes that result from the relative positions, throughout the lunar month, of the moon, Earth and sun,\" study author Horacio de la Iglesia, a biology professor at the University of Washington, told Space.com.\n\nWe know that sunlight is a major influence on how and when we sleep. Like the other animals living on planet Earth, our natural circadian rhythms follow cues from our environment like sunlight to influence our sleep patterns. In the new study, the researchers collected evidence from over the last nine years that shows a correlation between sleep and the moon's gravity.\n\nThe scientists saw sleep synchronizing with changes in the moon in Toba/Qom indigenous communities in Argentina. This remained true for communities in areas both with and without access to electric lights. And in Seattle, researchers saw the sleep of undergraduate students also lining up with the moon. These observations were especially significant, as Seattle is a bright, major city so the sleep effects couldn't be attributed to moonlight."
-  },
-  {
-    "title": "Lower-cost nanomanufacturing may transform medical devices",
-    "link": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
-    "slug": "lower-cost-nanomanufacturing-may-transform-medical-devices-04d493ea",
-    "pubDate": "Wed, 16 Dec 2026 14:40:10 EST",
-    "category": "Nanotech",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/lower-cost-nanomanufac.jpg",
-    "isReal": true,
-    "summary": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sens…",
-    "excerpt": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser nanofabrication (UC-LN), an approach that could enable ultraprecise nanoscale manufacturing using far less expensive methods than existing techniques.",
-    "preview": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser nanofabrication (UC-LN), an approach that could enable ultraprecise nanoscale manufacturing using far less expensive methods than existing techniques.\n\nDepending on their design, structures could potentially sense temperature, emit light or perform other specialized functions that would traditionally require multiple manufacturing steps. In health care, the technology could support highly customized implants, tissue scaffolds and drug-delivery systems. In optical and photonic technologies, it could underpin advances in communications, sensing and imaging.\n\nThe article also highlights pioneering work in areas such as patient-specific bioprinting and minimally invasive fracture fixation.\n\nThe research brings together developments from across the field to assess the technology's capabilities, identify remaining challenges and outline future directions for research and industrial adoption.\n\nProfessor Baohua Jia, Dr. Lei Ding and Associate Professor Han Lin provide an expert assessment of a rapidly advancing area of nanomanufacturing that is attracting growing attention for its potential to make advanced fabrication more affordable and scalable."
-  },
-  {
-    "title": "Scientists clear up the twisted history of corkscrew light",
-    "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-    "slug": "scientists-clear-up-the-twisted-history-of-corkscrew-light-d7505a57",
-    "pubDate": "Wed, 16 Dec 2026 14:20:08 EST",
-    "category": "Quantum Physics",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/scientists-clear-up-tw.jpg",
-    "isReal": true,
-    "summary": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expec…",
-    "excerpt": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
-    "preview": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.\n\nBut he walked out amazed that the student, Yu-Lung Tang, and his adviser, Hartmut Häffner, had solved a mystery that had perplexed him and other chemists for decades.\n\n\"I got the impression they didn't realize what they had, in a way,\" said Zuerch, an associate professor of chemistry at UC Berkeley. \"They were talking about it as more like a technicality, and I was like, well, you probably solved a problem that the field—a different field that you may not be aware of—has had for 20 years.\"\n\nThe conundrum was why twisted light—corkscrewing wavefronts that are used for communications and as a curiosity to spin up miniature motors—did not interact as predicted with things as small as molecules. In the early 2000s, chemists had hoped to employ the light's orbital angular momentum to probe molecules that have a twist, like the right-handed double helix of DNA and the left-handed alpha helix of proteins. Tang and Häffner have now shown why chemists failed.\n\n\"People have thought about using orbital angular momentum to trace the handedness of chemical reactions, for example. It could help you predict a lot of things that can be very useful,\" said Tang, who, incidentally, passed his qualifiers. \"But they found no evidence that molecules engaged with OAM. They had been puzzled about it, and our result explains that.\""
   },
   {
     "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
@@ -244,19 +551,6 @@
     "preview": "An El Niño-fueled heat wave off California is disrupting marine ecosystems and causing a temporary rise in sea levels, increasing the risk of coastal flooding.\n\nOn Monday (Dec. 14), NASA's Earth Observatory published a heat map of the coastline, which revealed large patches of water that were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average.\n\nResearchers have been monitoring this heat wave for a year, since before the official onset of El Niño on June 11. The heat wave has already been breaking records since the spring, with daily sea surface temperatures often hitting their highest levels on record. And now El Niño has injected extra heat into what has often already been a baking coastline.\n\n\"This event was unusual on its own — we don't often see heat waves of this magnitude off Southern California at that time of year,\" Andrew Leising, a research oceanographer at the National Oceanic and Atmospheric Administration's (NOAA) Southwest Fisheries Science Center, said in a statement accompanying the heat map. \"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\""
   },
   {
-    "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
-    "link": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
-    "slug": "researchers-propose-real-time-laser-control-for-3d-printing-inside-living-tissue-c7510de0",
-    "pubDate": "Wed, 16 Dec 2026 12:20:08 EST",
-    "category": "Optics",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/researchers-propose-re.jpg",
-    "isReal": true,
-    "summary": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using lase…",
-    "excerpt": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the feasibility of this technology, ensuring the precision and safety of the printing process remains one of the key challenges.",
-    "preview": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the feasibility of this technology, ensuring the precision and safety of the printing process remains one of the key challenges.\n\nIn a recent article published in the journal Advanced Science, Professor Mangirdas Malinauskas, a researcher at the Laser Research Center of the Faculty of Physics at Vilnius University (VU), together with colleagues from the University of Stuttgart and the University of Milano-Bicocca, proposes a printing control framework that would enable laser parameters to be adjusted in real time in response to changes in living tissue. The perspective article reviews what has already been demonstrated experimentally and identifies the remaining challenges that need to be addressed before such a system can operate within a living organism.\n\nMalinauskas compares the potential of laser 3D printing in medicine to building a ship inside a bottle. Rather than attempting to push a fully assembled ship through the narrow neck of the bottle, a builder constructs it inside. Following a similar principle, a light-sensitive material could be injected into the body through a needle and used to create a structure considerably larger than the diameter of the needle itself."
-  },
-  {
     "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
     "link": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
     "slug": "astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life-0254017e",
@@ -281,19 +575,6 @@
     "summary": "Three labs saw superconductivity at a temperature just below freezing",
     "excerpt": "Three labs saw superconductivity at a temperature just below freezing",
     "preview": "Three labs saw superconductivity at a temperature just below freezing\n\nSuperconductors promise perfectly efficient electricity, with no energy loss to heat. This means they can be used to build superstrong magnets and powerful magnetic fields, such as those in magnetic resonance imaging (MRI) machines or particle accelerators. But right now most superconductors only work when they’re chilled to near absolute zero, or around –459 degrees Fahrenheit, limiting where they can be used. For decades, physicists have tried (and failed) to find any superconductors that work at room temperature—but three new studies suggest we are finally getting closer.\n\nIn many superconductors, atomic vibrations nudge electrons into pairs, and these move in lockstep, gliding through the material without bumping into anything. Heat shakes these pairs apart, which is why superconductors need to be kept ultracold to work. Lighter atoms vibrate faster and hold electrons together more tightly, so theoretically, hydrogen, the lightest element, should be ideal superconducting material.\n\nThe problem is that hydrogen only behaves like a metal when it is exposed to immense pressure. To achieve that, researchers crush hydrogen-rich compounds between the tips of two diamonds. Physicists in Mainz, Germany, and their colleagues used this approach to set temperature records for superconductivity: –94 degrees F (–70 degrees Celsius) in 2015 and about –9.7 degrees F (about –23 degrees C) in 2019. But the progress stalled, and the field descended into drama as high-profile claims of room-temperature superconductivity were retracted amid a reproducibility crisis."
-  },
-  {
-    "title": "RNA robot gains chemical armor and new design rules",
-    "link": "https://phys.org/news/2026-12-rna-robot-gains-chemical-armor.html",
-    "slug": "rna-robot-gains-chemical-armor-and-new-design-rules-c1f745e8",
-    "pubDate": "Wed, 16 Dec 2026 11:20:04 EST",
-    "category": "Nanotech",
-    "sourceName": "Phys.org",
-    "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/rna-robot-gains-chemic-1.jpg",
-    "isReal": true,
-    "summary": "RNA nanorobots can perform complex functions, but they are usually highly unstable in the body—not least because enzymes in the blood cut them into pieces. Now, researchers at Aarh…",
-    "excerpt": "RNA nanorobots can perform complex functions, but they are usually highly unstable in the body—not least because enzymes in the blood cut them into pieces. Now, researchers at Aarhus University have built a new version of the nanorobots with a form of chemical armor that keeps them stable for hours. The protection changes both RNA's shape and function—and requires new design rules.",
-    "preview": "RNA nanorobots can perform complex functions, but they are usually highly unstable in the body—not least because enzymes in the blood cut them into pieces. Now, researchers at Aarhus University have built a new version of the nanorobots with a form of chemical armor that keeps them stable for hours. The protection changes both RNA's shape and function—and requires new design rules.\n\nA tiny machine that examines a blood sample for signs of disease. Or a wastewater sample for signs of pollution. These are some of the tasks researchers hope to tackle with robots built from RNA—the molecule that, among other things, carries genetic messages within our cells. In the longer term, the aim is also to use the robots for targeted medical treatment.\n\nBut all of this requires robots that can withstand the enzymes found in both blood and wastewater, which can cut ordinary RNA into pieces within just a few minutes.\n\nNow, a team of researchers at Aarhus University has shown that giving an RNA structure chemical \"armor\" made of fluorine atoms kept it intact for up to 52 hours in diluted blood serum. Serum is the liquid left after blood has clotted.\n\nIn a separate experiment, the researchers gave the same armor to an RNA robot they developed in 2024. After half an hour in diluted blood serum, the armored robot could still be activated. The original, unprotected robot could not.\n\nIn a paper in Nature Nanotechnology, the Aarhus University team shows how fluorine changes the folding and function of RNA structures. This provides new design rules for the more durable material."
   },
   {
     "title": "Astronomers find a ghostly galaxy filled with giant stars",
@@ -386,19 +667,6 @@
     "preview": "The massive spike in water temperatures is already warping local ecosystems and could get worse\n\nThe first to arrive in California’s normally chilly waters this fall were the silver-striped wahoo and some smaller tunas. As the weeks passed, there were color-changing razor surgeonfish, elegant Moorish idols and even horned herds of pygmy devil rays that can leap through the air. All of these are warm-water-loving species, and none of the latter three had ever previously been reported swimming in these coastal waters. Yet a recent surge of heat linked to an exceptionally strong El Niño has brought a parade of tropical denizens northward.\n\n“At first, it was certainly very exciting,” says Ben Frable, a Scripps Institution of Oceanography ichthyologist. But “now that it’s persisting, especially into what should be our cold-water season, it’s starting to stress me out.”\n\nAn existing marine heat wave and pulses of warm water from the tropics courtesy of El Niño have left the waters off the coast of California astoundingly warm. Sea surface temperatures are hovering above 70 degrees Fahrenheit to the south of Santa Barbara and in the 60s to the north, with some places as much as 10 degrees above average. And it’s been persisting for months. Along with causing coastal flooding and amping up rainfall from storms, these bathtub temperatures are already wreaking havoc on local ecosystems—and scientists can’t say yet just how bad it could get.\n\nIf you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today."
   },
   {
-    "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
-    "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
-    "slug": "nasa-s-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldn-t-the-universe-s-mysterious-little-red-dots-4652a57b",
-    "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/GZ6oYubhfSuhvcYVgN8KCo-2000-80.png",
-    "isReal": true,
-    "summary": "You may have heard there is a new space telescope on the block (if \"the block\" reaches out 1 million miles from Earth), called the Nancy Grace Roman Space Telescope, and astronomer…",
-    "excerpt": "You may have heard there is a new space telescope on the block (if \"the block\" reaches out 1 million miles from Earth), called the Nancy Grace Roman Space Telescope, and astronomers are quite rightly excited about it. Adding to that excitement is the suggestion that Roman could be the key to solving the mystery of so-called \"Little Red Dots.\"Little Red Dots have been a puzzle ever since the James Webb Space Telescope (JWST) started to uncover them in the early universe. Not only is there no accepted explanation for what Little Red Dots are, although many possibilities are being mused over, but these curious objects seem to disappear before the universe reaches about 1.5 to 2 billion years old. \"Little Red Dots are probably the most unexpected discovery in astronomy during the first few years of the JWST mission,\" Xiaohui Fan of the University of Arizona told Space.com. Thus, astronomers…",
-    "preview": "You may have heard there is a new space telescope on the block (if \"the block\" reaches out 1 million miles from Earth), called the Nancy Grace Roman Space Telescope, and astronomers are quite rightly excited about it. Adding to that excitement is the suggestion that Roman could be the key to solving the mystery of so-called \"Little Red Dots.\"\n\nLittle Red Dots have been a puzzle ever since the James Webb Space Telescope (JWST) started to uncover them in the early universe. Not only is there no accepted explanation for what Little Red Dots are, although many possibilities are being mused over, but these curious objects seem to disappear before the universe reaches about 1.5 to 2 billion years old.\n\n\"Little Red Dots are probably the most unexpected discovery in astronomy during the first few years of the JWST mission,\" Xiaohui Fan of the University of Arizona told Space.com.\n\nThus, astronomers would really like to get to the bottom of what Little Red Dots are and why there seems to be none of them around in the modern universe at short distances or lower redshifts. Now it seems that Roman, the JWST's sibling telescope, which sent its first images back to Earth this week, could help solve this puzzle."
-  },
-  {
     "title": "Nanolasers get even smaller",
     "link": "https://physicsworld.com/a/nanolasers-get-even-smaller/",
     "slug": "nanolasers-get-even-smaller-9d365bbd",
@@ -437,69 +705,6 @@
     "excerpt": "Quantum dots are nanoscale sources of light. They are of technological interest because they have useful properties, including high brightness and the ability to emit light across the visible spectrum. However, quantum dots emit light in all directions, with no preferred polarisation and poor spatial coherence. This limits their usefulness in applications that require light to travel in specific directions or possess particular polarisation states. In this work, the researchers developed a special nanostructured surface called a symmetry free resonant metasurface that sits beneath the quantum dots. Rather than allowing the emitted light to spread in all directions, the metasurface redirects it into chosen directions with selected polarisations. Previous metasurfaces based on so called bound states in the continuum (BICs) could improve the coherence of emitted light, but they were…"
   },
   {
-    "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-    "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-    "slug": "a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life-a517a7ed",
-    "pubDate": "Tue, 15 Dec 2026 22:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/eUojHP2y5Qd8ycHnxj8dsh-1600-80.png",
-    "isReal": true,
-    "summary": "Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on.The long-running NASA mission, out of fuel, was shut down this month after 25 year…",
-    "excerpt": "Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on.The long-running NASA mission, out of fuel, was shut down this month after 25 years of service at Mars. But its archive of images is vast. Odyssey’s work includes blanketing the Red Planet with more than one million infrared images in search of landing sites and interesting Martian geology—potentially including life-hosting areas.\"There's something of a holy grail search that is ongoing,\" Jeffrey Plaut, Odyssey project scientist at NASA's Jet Propulsion Laboratory (JPL), told Space.com of the work. He said there very well could be \"little nuggets\" buried in the heat-seeking imagery from THEMIS, or the Thermal Emission Imaging System.“What was an original goal that has never been reached is to identify a place that's literally a hot spot. That indicates that heat is rising from the interior…",
-    "preview": "Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on.\n\nThe long-running NASA mission, out of fuel, was shut down this month after 25 years of service at Mars. But its archive of images is vast. Odyssey’s work includes blanketing the Red Planet with more than one million infrared images in search of landing sites and interesting Martian geology—potentially including life-hosting areas.\n\n\"There's something of a holy grail search that is ongoing,\" Jeffrey Plaut, Odyssey project scientist at NASA's Jet Propulsion Laboratory (JPL), told Space.com of the work. He said there very well could be \"little nuggets\" buried in the heat-seeking imagery from THEMIS, or the Thermal Emission Imaging System.\n\n“What was an original goal that has never been reached is to identify a place that's literally a hot spot. That indicates that heat is rising from the interior at an anomalous rate at, for example, a hot spring or cracks where hot gases are emanating,” said Plaut, who was speaking by phone from the sidelines of the American Geophysical Union fall meeting in San Francisco.\n\nIt’s not a slam-dunk that life ever was on Mars, or that it continues today, were it ever present in the past. That said, the planet has potentially exciting ingredients for life—extensive evidence of persistent, running water as well as some period of time with a thick atmosphere and a warmer surface. Internal heat, studies have shown, could have helped microbes persist on the planet—similar to what we see in harsh environments on Earth."
-  },
-  {
-    "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
-    "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
-    "slug": "on-this-day-in-space-dec-15-1612-an-astronomer-observes-the-andromeda-galaxy-with-a-telescope-for-the-1st-time-3c1b8f61",
-    "pubDate": "Tue, 15 Dec 2026 19:39:38 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/ii6Tbyn3EFaYXTtnySpgLg-2133-80.jpg",
-    "isReal": true,
-    "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. The Andromeda galaxy (also known as M31) is the cl…",
-    "excerpt": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. The Andromeda galaxy (also known as M31) is the closest major galaxy to our own Milky Way, and it can be seen with the naked eye. Early astronomers thought it was a nebula, or a glowing cloud of space dust. Even after Simon Marius saw it through a telescope for the first time, he still couldn't tell that it was actually a galaxy filled with about a trillion stars. It took another 300 years before Edwin Hubble came along and figured out that it was a galaxy.The Andromeda Galaxy as seen by modern telescopes. (Image credit: Vaonis)Why it matteredWhen Simon Marius trained his telescope on the Andromeda galaxy in 1612, he became not only the first person ever to observe Andromeda. He became the first person in history to see another galaxy at all. In his 1614 book…"
-  },
-  {
-    "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-    "link": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
-    "slug": "nasa-s-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos-c077659b",
-    "pubDate": "Tue, 15 Dec 2026 18:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/RF7snvEnebMoLnr4CBnKE9-1920-80.jpg",
-    "isReal": true,
-    "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.The Nancy Grace Roman Space Telescope is orbiting Lagrange p…",
-    "excerpt": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.The Nancy Grace Roman Space Telescope is orbiting Lagrange point 2, which is a million miles (1.5 million km) away from Earth in the opposite direction of the sun, joining other telescopes seeking a stable spot for observations. It reached the destination on Dec. 8, a day after managers released breathtaking images of objects like nebulas and galaxy clusters.\"This location also offers exceptionally stable optical performance and a constant, unobstructed view of a wide swath of the sky. Earth doesn't block much of Roman's view since it's so distant,\" NASA officials wrote in a statement about the milestone. What's more, the orbit is crucial for Roman's aim to look at the infrared universe. Closer to Earth, sun or the moon, the heat from these objects could interfere with…"
-  },
-  {
-    "title": "Scientists zapped a superconductor with lasers, solving a 40-year-old quantum mystery",
-    "link": "https://www.livescience.com/physics-mathematics/particle-physics/scientists-zapped-a-superconductor-with-lasers-solving-a-40-year-old-quantum-mystery",
-    "slug": "scientists-zapped-a-superconductor-with-lasers-solving-a-40-year-old-quantum-mystery-42db5792",
-    "pubDate": "Tue, 15 Dec 2026 17:55:04 +0000",
-    "category": "Quantum Physics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/7CJ8ZscDdaaWmeuVqbe8Hm-1000-80.jpg",
-    "isReal": true,
-    "summary": "A strange state of matter called the \"pseudogap\" is surprisingly competitive in certain chemical compounds: Instead of acting as a transition into superconductivity as researchers …",
-    "excerpt": "A strange state of matter called the \"pseudogap\" is surprisingly competitive in certain chemical compounds: Instead of acting as a transition into superconductivity as researchers expected, the pseudogap state is actually warring with superconductivity — and it could be a big step toward developing higher-temperature superconductors.Superconductivity is a special state of matter that some metals transition to where electrons flow without resistance, meaning electricity can travel extremely quickly and efficiently. However, most superconductors work only when they're cooled very close to absolute zero. If the material gets too warm, it changes back to a normal metal, losing the properties that make superconductors critical for applications like creating strong magnetic fields for MRI machines and particle accelerators.To reach temperatures that low, the material has to be cooled with a…",
-    "preview": "A strange state of matter called the \"pseudogap\" is surprisingly competitive in certain chemical compounds: Instead of acting as a transition into superconductivity as researchers expected, the pseudogap state is actually warring with superconductivity — and it could be a big step toward developing higher-temperature superconductors.\n\nSuperconductivity is a special state of matter that some metals transition to where electrons flow without resistance, meaning electricity can travel extremely quickly and efficiently. However, most superconductors work only when they're cooled very close to absolute zero. If the material gets too warm, it changes back to a normal metal, losing the properties that make superconductors critical for applications like creating strong magnetic fields for MRI machines and particle accelerators.\n\nTo reach temperatures that low, the material has to be cooled with a cryogen, like liquid helium or liquid nitrogen, which limits superconductivity's applications due to cost and practicality. Cryogens are expensive to transport, store and use because they need to be kept at high pressures, using special equipment, and they require extra safety precautions to handle.\n\nTo work, many superconductors need liquid helium, which cools them to roughly minus 452 degrees Fahrenheit (minus 269 degrees Celsius). But liquid helium is extremely expensive, and helium atoms are so small that they tend to leak out of pressurized containers."
-  },
-  {
-    "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
-    "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
-    "slug": "the-8-best-space-and-sci-fi-games-on-nintendo-switch-2-7e11cd44",
-    "pubDate": "Tue, 15 Dec 2026 17:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/7x3gjqzQRcU4HZanr6GLWV-1920-80.jpg",
-    "isReal": true,
-    "summary": "It doesn't work when you type it out, so just assume you heard that iconic click sound because we're looking at the best space and sci-fi games on Nintendo Switch 2.We've already r…",
-    "excerpt": "It doesn't work when you type it out, so just assume you heard that iconic click sound because we're looking at the best space and sci-fi games on Nintendo Switch 2.We've already run down the best space and sci-fi games on the Nintendo Switch (and you can play all of them on the Switch 2 as well), but this list is reserved for games that require the upgraded Switch 2.Nintendo has a couple of sci-fi franchises in its IP war chest — namely Metroid and Star Fox — and while Fox McCloud has made it onto our list, we couldn't bring ourselves to recommend the disappointingly mediocre Metroid Prime 4. Thankfully, third-party developers have brought their sci-fi A-game to Nintendo's handheld, so there is plenty to recommend.So, let's barrel roll into our list of the best space and sci-fi games on Nintendo Switch 2 (in no particular order).1. High On Life 1 & 2(Image credit: Squanch Games)Release…",
-    "preview": "It doesn't work when you type it out, so just assume you heard that iconic click sound because we're looking at the best space and sci-fi games on Nintendo Switch 2.\n\nWe've already run down the best space and sci-fi games on the Nintendo Switch (and you can play all of them on the Switch 2 as well), but this list is reserved for games that require the upgraded Switch 2.\n\nNintendo has a couple of sci-fi franchises in its IP war chest — namely Metroid and Star Fox — and while Fox McCloud has made it onto our list, we couldn't bring ourselves to recommend the disappointingly mediocre Metroid Prime 4. Thankfully, third-party developers have brought their sci-fi A-game to Nintendo's handheld, so there is plenty to recommend.\n\nSo, let's barrel roll into our list of the best space and sci-fi games on Nintendo Switch 2 (in no particular order).\n\nRelease date: September 3, 2025 / July 1, 2026 | Developer: Squanch Games | Genre: First-person shooter\n\nA cheat entry to kick things off, because it's actually two games. Both the original High on Life and the 2026 sequel have made their way to the Nintendo Switch 2, and they're both well worth your time if you love action games stuffed to bursting with wacky comedy."
-  },
-  {
     "title": "Invisibility fields could make objects disappear without a cloak",
     "link": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
     "slug": "invisibility-fields-could-make-objects-disappear-without-a-cloak-f4038b5c",
@@ -511,44 +716,6 @@
     "summary": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
     "excerpt": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
     "preview": "Objects could be made to disappear using “invisibility fields”, a sort of electromagnetic shroud that manipulates light. Though the idea has been around for some time, it is only now that the mathematics of how to create them is being ironed out.\n\nFor about two decades, researchers have been able to create basic invisibility cloaks that channel light around objects in such a way as to make it look like they aren’t there at all. These cloaks are physical objects themselves, often made using unusual materials to create the desired effect.\n\nInvisibility fields, on the other hand, involve manipulating electromagnetic fields. An object is visible to us when light hits it and scatters, but invisibility fields warp the light waves to stop this from happening.\n\nSo far, researchers have managed to calculate invisibility fields for only some very specific objects, such as a cylinder that perfectly conducts electricity or certain types of spheres made from perfectly even electric insulators.\n\nStealth rubber coating could make submarines nearly invisible to sonar"
-  },
-  {
-    "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
-    "link": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
-    "slug": "two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026-7eb104e5",
-    "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/zTKoytuAPNqeHrNMwhdnY5-1920-80.png",
-    "isReal": true,
-    "summary": "The Didymos asteroid with the Dimorphos moonlet looking very close in an image snapped by Hera on Dec. 7, 2026. (Image credit: ESA)Have you ever seen two asteroids snuggle close to…",
-    "excerpt": "The Didymos asteroid with the Dimorphos moonlet looking very close in an image snapped by Hera on Dec. 7, 2026. (Image credit: ESA)Have you ever seen two asteroids snuggle close together? Well now you have, as Europe's Hera mission has captured snapshots of the Didymos asteroid and its tiny moonlet Dimorphos looking downright cozy in space. What is it? Recently, the European Space Agency's Hera mission delivered photographs from its flyby of the Dimorphos asteroid system which includes Didymos itself and the tiny moonlet asteroid Dimorphos. In new snapshots from Hera, captured on Dec. 7 from a vantage point 16.7 miles (27 kilometer) away, we can see the tiny Dimorphos (which measures 495 feet (151 meters) across) looking like it is cozied right up against the much-larger Didymos (2,395 ft (730 m) across). But while these photos picture the two as nearly touching, they are actually about…"
-  },
-  {
-    "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
-    "link": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
-    "slug": "kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration-08ac3fa9",
-    "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Space.com",
-    "image": "https://cdn.mos.cms.futurecdn.net/BHJ4WwrdL3DEGkJn9TwFtg-1920-80.jpg",
-    "isReal": true,
-    "summary": "A nation with deep ties to the Russian space program just signed on to a U.S.-led framework for exploration of the final frontier.On Sunday (Dec. 13), Kazakhstan, home to the Russi…",
-    "excerpt": "A nation with deep ties to the Russian space program just signed on to a U.S.-led framework for exploration of the final frontier.On Sunday (Dec. 13), Kazakhstan, home to the Russia-run Baikonur Cosmodrome, became the 79th signatory to the Artemis Accords, a set of principles designed to encourage safe and responsible exploration of the moon and other off-Earth locales.\"Kazakhstan has been at the center of humanity's journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,\" NASA Administrator Jared Isaacman said in a NASA statement on Sunday. NASA Administrator Jared Isaacman, right, President Kassym-Jomart Tokayev of the Republic of Kazakhstan, center left, and Zhaslan Madiyev, Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development of the…",
-    "preview": "A nation with deep ties to the Russian space program just signed on to a U.S.-led framework for exploration of the final frontier.\n\nOn Sunday (Dec. 13), Kazakhstan, home to the Russia-run Baikonur Cosmodrome, became the 79th signatory to the Artemis Accords, a set of principles designed to encourage safe and responsible exploration of the moon and other off-Earth locales.\n\n\"Kazakhstan has been at the center of humanity's journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,\" NASA Administrator Jared Isaacman said in a NASA statement on Sunday.\n\n\"As we return astronauts to the moon, establish an enduring presence there and prepare for Mars, we have an extraordinary opportunity to build upon that legacy,\" he added. \"It is fitting that a nation with such a remarkable place in the history of human spaceflight will now help write its next great chapter.\""
-  },
-  {
-    "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-    "link": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
-    "slug": "december-s-christmas-eve-cold-moon-will-be-the-biggest-and-brightest-supermoon-since-2018-ea28aca3",
-    "pubDate": "Tue, 15 Dec 2026 12:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/6agY84mxqf4ze2E7b3feQ6-2000-80.jpg",
-    "isReal": true,
-    "summary": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk. December's full moon, known as the Cold M…",
-    "excerpt": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk. December's full moon, known as the Cold Moon, will be a \"supermoon,\" meaning it appears bigger and brighter than usual. In fact, this month's full moon will be the biggest and brightest of the year and will appear higher in the night sky than any other full moon for observers across much of the Northern Hemisphere.Officially full at 8:28 p.m. ET on Wednesday, Dec. 23, the Cold Moon will rise in the east around sunset and appear bright and full on Tuesday, Wednesday and Christmas Eve, giving skywatchers two opportunities to enjoy the spectacle. You can easily enjoy the full moon with the naked eye, but a good pair of binoculars or a nice backyard telescope can help you zoom in on extraordinary details, such as famous craters and lunar landing sites.…",
-    "preview": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk.\n\nDecember's full moon, known as the Cold Moon, will be a \"supermoon,\" meaning it appears bigger and brighter than usual. In fact, this month's full moon will be the biggest and brightest of the year and will appear higher in the night sky than any other full moon for observers across much of the Northern Hemisphere.\n\nOfficially full at 8:28 p.m. ET on Wednesday, Dec. 23, the Cold Moon will rise in the east around sunset and appear bright and full on Tuesday, Wednesday and Christmas Eve, giving skywatchers two opportunities to enjoy the spectacle.\n\nThe Cold Moon will appear at moonrise on the eastern horizon during twilight on Dec. 23. It will rise slightly later on Christmas Eve, around an hour after sunset in many locations. Watching the moon rise near the horizon can make it appear unusually large — an effect known as the moon illusion. It will also appear orange as its light passes through more of Earth's atmosphere."
   },
   {
     "title": "The Kondo effect: how an impossible prediction reshaped modern physics",
@@ -564,19 +731,6 @@
     "preview": "A metal’s resistance shouldn’t rise to infinity at absolute zero, but that’s what a theory developed in 1964 by Jun Kondo – anchored in experiments by Myriam Sarachik – seemed to suggest. In part two of a three-part series, Mayank Shreshtha explains how resolving this puzzle took physicists over a decade, in work that fed into two Nobel prizes\n\nWhy does the electrical resistance of some metals dip and then rise at ultralow temperatures? The surprising minimum, which was discovered in the 1930s, occurs when non-magnetic metals, such as gold and copper, contain traces of magnetic impurities like iron and manganese. It was a puzzle that so stumped physicists that two decades later the Nobel laureate John Bardeen called it one of the greatest unsolved problems in condensed-matter physics.\n\nAs I described in the first part of this three-part series, the mystery was tackled through a series of pioneering experiments by the Belgian-born, US-based physicist Myriam Sarachik (1933–2021). The work, which she carried out as a young researcher at Bell Labs in the early 1960s, led to Sarachik publishing two key papers on the “resistance-minimum anomaly” in 1964. Her work provided the first clear evidence that the minimum appears only when the impurities retain their magnetism.\n\nOn the other side of the world, the Japanese theorist Jun Kondo (1930–2022) was also working on this problem. That same year he published his own theoretical explanation of the anomaly, citing Sarachik’s then-unpublished conference results as the key evidence for his theory (Prog. Theor. Phys. 32 37). Sarachik, in turn, credited Kondo in her 1964 paper (Phys. Rev. 135 A1041). Anchored in Sarachik’s data, “Kondo’s theory”, as it is conventionally known, successfully explains why the resistance minimum appears."
   },
   {
-    "title": "One of the world's highest lakes is disappearing — and an entire thriving ecosystem could vanish along with it",
-    "link": "https://www.livescience.com/planet-earth/rivers-oceans/one-of-the-worlds-highest-lakes-is-disappearing-and-an-entire-thriving-ecosystem-could-vanish-along-with-it",
-    "slug": "one-of-the-world-s-highest-lakes-is-disappearing-and-an-entire-thriving-ecosystem-could-vanish-along-with-it-4bd38fb0",
-    "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/NxNYFjyC4awQc3xeamMoVm-2000-80.jpg",
-    "isReal": true,
-    "summary": "Lake Titicaca — one of South America's largest freshwater bodies and the world's highest navigable lake — has been losing water at an alarming rate in recent years. It reached reco…",
-    "excerpt": "Lake Titicaca — one of South America's largest freshwater bodies and the world's highest navigable lake — has been losing water at an alarming rate in recent years. It reached record lows in 2023 and 2024, and although exceptional rainfall in 2025 allowed for a partial recovery, this year the lake's levels have dropped once again. Some researchers warn that Lake Titicaca could be approaching a tipping point that would permanently alter its fate and turn the delicate high-mountain ecosystem it supports — home to unique aquatic species and vast reed beds — from a thriving wetland into a desert devoid of life. Falling water levelsLake Titicaca is nestled in the Altiplano, a high-altitude Andes border region between Peru and Bolivia, characterized by vast open grasslands, wetlands and rugged mountain landscapes.Life on the Altiplano adapted to low oxygen levels, intense sunlight and extreme…",
-    "preview": "Lake Titicaca — one of South America's largest freshwater bodies and the world's highest navigable lake — has been losing water at an alarming rate in recent years.\n\nIt reached record lows in 2023 and 2024, and although exceptional rainfall in 2025 allowed for a partial recovery, this year the lake's levels have dropped once again.\n\nSome researchers warn that Lake Titicaca could be approaching a tipping point that would permanently alter its fate and turn the delicate high-mountain ecosystem it supports — home to unique aquatic species and vast reed beds — from a thriving wetland into a desert devoid of life.\n\nLake Titicaca is nestled in the Altiplano, a high-altitude Andes border region between Peru and Bolivia, characterized by vast open grasslands, wetlands and rugged mountain landscapes.Life on the Altiplano adapted to low oxygen levels, intense sunlight and extreme temperature swings.\n\nAcross the past several decades, the lake's level has averaged about 12,507 feet (3,812 meters) above sea level. But between May and November, it fell by about 25 inches (64 centimeters), Sixto Flores, regional director of the National Service of Meteorology and Hydrology in Puno, a city in southern Peru on the lake's shores, told Live Science. He predicts that the lake's level could drop by another 6 to 8 inches (15 to 20 cm) before the year's end.\n\nThe decline is particularly concerning because the lake is approaching levels not seen in nearly eight decades. Its all-time low was recorded in 1946, when the water level reached 12,488 feet (3,806.42 m). The levels recorded in 2023 and 2024 were the lowest since then, Flores said."
-  },
-  {
     "title": "Levitated magnet sets new spinning speed record",
     "link": "https://physicsworld.com/a/levitated-magnet-sets-new-spinning-speed-record/",
     "slug": "levitated-magnet-sets-new-spinning-speed-record-dd7c1c00",
@@ -590,19 +744,6 @@
     "preview": "A tiny neodymium particle suspended inside a superconducting magnet has become the world’s fastest-spinning magnetically levitated rotor, completing 138 million full rotations every minute. The swiftly-spinning device could be used to detect very weak magnetic fields and measure pressure within cryogenic environments. According to its developers in Italy, the UK, Latvia and Singapore, it could even form the basis of a powerful new type of dark matter detector.\n\nTo levitate the microsphere, physicists led by Andrea Vinante of the Istituto di Fotonica e Nanotecnologie IFN-CNR in Trento, Italy, needed to overcome both gravity and the attractive van der Waals force that would otherwise keep it fixed to a surface. To do this, they constructed a cylindrical trap made of lead, a type I superconductor. This trap creates the magnetic field “landscape” required to levitate the ferromagnetic neodymium sphere via a phenomenon called Meissner-state field expulsion, which occurs when currents within a superconductor completely oppose the external magnetic field. They placed the trap inside a vacuum chamber cryogenically cooled to 4.2 K using liquid helium, thereby ensuring that the lead remains in a superconducting state."
   },
   {
-    "title": "Blood-red 'heartbeat' pulses at the center of surging Svalbard glacier",
-    "link": "https://www.livescience.com/planet-earth/arctic/blood-red-heartbeat-pulses-at-the-center-of-surging-svalbard-glacier-earth-from-space",
-    "slug": "blood-red-heartbeat-pulses-at-the-center-of-surging-svalbard-glacier-fb503441",
-    "pubDate": "Tue, 15 Dec 2026 08:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/AVhgJBWjJWk8MXF6MvYTiE.gif",
-    "isReal": true,
-    "summary": "QUICK FACTSWhere is it? Stonebreen glacier, Edgeøya, Norway [77.81225296, 23.79008443]What's in the images? A rhythmic \"heartbeat\" caused by changes in a surging glacierWhere do th…",
-    "excerpt": "QUICK FACTSWhere is it? Stonebreen glacier, Edgeøya, Norway [77.81225296, 23.79008443]What's in the images? A rhythmic \"heartbeat\" caused by changes in a surging glacierWhere do the images come from? NASA's Inter-mission Time Series of Land Ice Velocity and Elevation (ITS_LIVE) projectWhen were the images taken? Between 2014 and 2022This hypnotic time-lapse image, made using satellite data, shows an unusually speedy glacier repeatedly \"surging\" forward over an eight-year period. The blood-red color, which has been added to the image, makes it look like the hefty ice mass \"pulses like a heart,\" representatives from NASA's Earth Observatory wrote. The rhythmic glacier, named Stonebreen, is located on Edgeøya, also known as Edge Island, the third-largest landmass in the Norwegian archipelago Svalbard, located between mainland Norway and Greenland. Like most of the other Svalbard islands,…",
-    "preview": "Where is it? Stonebreen glacier, Edgeøya, Norway [77.81225296, 23.79008443]\n\nWhat's in the images? A rhythmic \"heartbeat\" caused by changes in a surging glacier\n\nWhere do the images come from? NASA's Inter-mission Time Series of Land Ice Velocity and Elevation (ITS_LIVE) project\n\nThis hypnotic time-lapse image, made using satellite data, shows an unusually speedy glacier repeatedly \"surging\" forward over an eight-year period.\n\nThe blood-red color, which has been added to the image, makes it look like the hefty ice mass \"pulses like a heart,\" representatives from NASA's Earth Observatory wrote.\n\nThe rhythmic glacier, named Stonebreen, is located on Edgeøya, also known as Edge Island, the third-largest landmass in the Norwegian archipelago Svalbard, located between mainland Norway and Greenland. Like most of the other Svalbard islands, Edgeøya was once a hotspot for ecologically destructive whaling activity but is now a protected safe haven for a wide range of Arctic animals, including walruses (Odobenus rosmarus), reindeer (Rangifer tarandus) and polar bears (Ursus maritimus), which hibernate in extremely elusive dens across the archipelago."
-  },
-  {
     "title": "One of the biggest assumptions about dark matter may be wrong",
     "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
     "slug": "one-of-the-biggest-assumptions-about-dark-matter-may-be-wrong-6e1432cd",
@@ -614,45 +755,6 @@
     "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The …",
     "excerpt": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
     "preview": "Dark matter remains one of the most enduring mysteries in physics. Although it accounts for most of the matter in the universe and plays a crucial role in how galaxies form and move, scientists have yet to detect it directly. Over the years, physicists have proposed dozens of possible explanations for its identity, ranging from exotic subatomic particles to ancient black holes that formed shortly after the Big Bang.\n\nWithout direct evidence to establish what dark matter is, physicists often rely on a theoretical principle known as naturalness. Rather than asking \"is this candidate detected,\" they ask \"is this candidate natural.\"\n\nMuch like Occam's razor, naturalness favors explanations that work without requiring an improbable degree of precision in their underlying assumptions. If a theory can explain the observable universe without several unrelated quantities having to cancel each other out to many decimal places, it is generally considered natural. Models that depend on such remarkably precise adjustments tend to be viewed with greater skepticism, although they cannot necessarily be ruled out.\n\nFor decades, naturalness has influenced which dark matter theories physicists consider most worthy of investigation. Yet the concept is difficult to define precisely and has not always been applied consistently when evaluating competing explanations.\n\nStefano Profumo, a professor of physics at the University of California, Santa Cruz, addresses this problem in a new paper published in Physical Review D. Instead of approaching naturalness as an abstract theoretical principle, Profumo uses a mathematical framework to compare two fundamentally different dark matter candidates under the same criteria."
-  },
-  {
-    "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
-    "link": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw",
-    "slug": "like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw-1d3beb09",
-    "pubDate": "Mon, 14 Dec 2026 21:11:56 +0000",
-    "category": "Optics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/nmqRouTo56EF2q9wixtWF6-1270-80.jpg",
-    "isReal": true,
-    "summary": "The exceptionally well-preserved skeleton of a newfound predatory dinosaur with unusually short arms is challenging scientists' previous understanding of birds evolved from dinosau…",
-    "excerpt": "The exceptionally well-preserved skeleton of a newfound predatory dinosaur with unusually short arms is challenging scientists' previous understanding of birds evolved from dinosaurs. The dinosaur, named Vividavenatrix pandonyx, lived between roughly 100 million and 85 million years ago, during the Cretaceous period, in what is now Mongolia. Despite being a close evolutionary relative of modern birds, the dinosaur sported disproportionately short arms more reminiscent of those of some Tyrannosaurus rex relatives, including Nanotyrannus. The discovery suggests that the evolutionary transition from dinosaurs to birds — often characterized by shrinking bodies and lengthening arms that eventually became wings — had several instances of evolutionary experimentation, in which the arm length didn't follow this general trend. The researchers described the new species alongside an analysis of…",
-    "preview": "The exceptionally well-preserved skeleton of a newfound predatory dinosaur with unusually short arms is challenging scientists' previous understanding of birds evolved from dinosaurs.\n\nThe dinosaur, named Vividavenatrix pandonyx, lived between roughly 100 million and 85 million years ago, during the Cretaceous period, in what is now Mongolia. Despite being a close evolutionary relative of modern birds, the dinosaur sported disproportionately short arms more reminiscent of those of some Tyrannosaurus rex relatives, including Nanotyrannus.\n\nThe discovery suggests that the evolutionary transition from dinosaurs to birds — often characterized by shrinking bodies and lengthening arms that eventually became wings — had several instances of evolutionary experimentation, in which the arm length didn't follow this general trend. The researchers described the new species alongside an analysis of how body size and limb proportions evolved across 247 dinosaur species, including birds, in a study published Monday (Dec. 14) in the journal PNAS.\n\n\"We understood immediately that this dinosaur was showing us something very weird and unexpected, which were these very short arms,\" study first author Matteo Fabbri, an assistant professor of functional anatomy and evolution at the Johns Hopkins University School of Medicine, told Live Science.\n\nThe fossil was unearthed in 2002 in the Gobi Desert during a joint expedition between the American Museum of Natural History and the Mongolian Academy of Sciences. But amid the thousands of fossils collected during the expeditions to Mongolia, the specimen sat in museum storage for years."
-  },
-  {
-    "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
-    "link": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
-    "slug": "electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time-0a7e6b50",
-    "pubDate": "Mon, 14 Dec 2026 20:06:41 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/2gWPdQ3iP32AfVPKDSrqid-2560-80.jpg",
-    "isReal": true,
-    "summary": "Scientists have released the first three-dimensional images of the solar wind, the stream of electrically charged particles constantly emitted by the sun.Using images collected as …",
-    "excerpt": "Scientists have released the first three-dimensional images of the solar wind, the stream of electrically charged particles constantly emitted by the sun.Using images collected as part of NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission, researchers captured how this plasma leaves the sun's corona, or outermost atmosphere, before filling the rest of the solar system. The images (also available as a video) could improve forecasts of potentially hazardous space weather and other solar events, the researchers said.Space weather describes how the solar wind — along with more intense types of solar outbursts, such as solar flares and coronal mass ejections — influence Earth and the other planets in our solar system. When these outbursts pass over Earth, they can create stunning auroras near our planet's poles, but they can also disrupt electronics on Earth and in…",
-    "preview": "Scientists have released the first three-dimensional images of the solar wind, the stream of electrically charged particles constantly emitted by the sun.\n\nUsing images collected as part of NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission, researchers captured how this plasma leaves the sun's corona, or outermost atmosphere, before filling the rest of the solar system. The images (also available as a video) could improve forecasts of potentially hazardous space weather and other solar events, the researchers said.\n\nSpace weather describes how the solar wind — along with more intense types of solar outbursts, such as solar flares and coronal mass ejections — influence Earth and the other planets in our solar system. When these outbursts pass over Earth, they can create stunning auroras near our planet's poles, but they can also disrupt electronics on Earth and in orbit.\n\n\"Solar events such as coronal mass ejections, massive explosions of solar materials, create space weather that can impact space technology and astronaut safety,\" Craig DeForest, principal investigator of the PUNCH mission at the Southwest Research Institute in Boulder, Colorado, said in a statement."
-  },
-  {
-    "title": "Unistellar Envision Smart AR Binoculars review",
-    "link": "https://www.livescience.com/products/optics/unistellar-envision-smart-ar-binoculars-review",
-    "slug": "unistellar-envision-smart-ar-binoculars-review-250feee4",
-    "pubDate": "Mon, 14 Dec 2026 16:07:08 +0000",
-    "category": "Optics",
-    "sourceName": "Live Science",
-    "image": "https://cdn.mos.cms.futurecdn.net/Vch4E28tUMjeCtnxBUGs5H-2560-80.jpg",
-    "isReal": true,
-    "summary": "After we'd been having trouble testing Unistellar's new AR smart binoculars — named Envision — due to the constant, relentless and frankly depressing amount of cloud and fog coveri…",
-    "excerpt": "After we'd been having trouble testing Unistellar's new AR smart binoculars — named Envision — due to the constant, relentless and frankly depressing amount of cloud and fog covering my home over the past few weeks, Unistellar reached out to us and offered to fly us to Aix-en-Provence for a stargazing trip and a one-on-one demo of Envision with the co-CEO of Unistellar. Oui merci — où es mon passport?Key specificationsMagnification: 10xObjective lens diameter: 50 mmExit pupil: 5 mmEye relief: 11.8 mmAngular field of view: 6.5 degreesBattery life: 5 hoursCharging port: USB-CEnvironment: IP54Weight: 2.65 pounds (1.2 kg)After settling in nicely at possibly the swankiest hotel we've ever stayed in, we headed out to the gardens to get to grips with Envision in terrestrial mode before meeting up with Unistellar after dark to go stargazing. We were enjoying getting to grips with Envision while…",
-    "preview": "After we'd been having trouble testing Unistellar's new AR smart binoculars — named Envision — due to the constant, relentless and frankly depressing amount of cloud and fog covering my home over the past few weeks, Unistellar reached out to us and offered to fly us to Aix-en-Provence for a stargazing trip and a one-on-one demo of Envision with the co-CEO of Unistellar. Oui merci — où es mon passport?\n\nMagnification: 10xObjective lens diameter: 50 mmExit pupil: 5 mmEye relief: 11.8 mmAngular field of view: 6.5 degreesBattery life: 5 hoursCharging port: USB-CEnvironment: IP54Weight: 2.65 pounds (1.2 kg)\n\nAfter settling in nicely at possibly the swankiest hotel we've ever stayed in, we headed out to the gardens to get to grips with Envision in terrestrial mode before meeting up with Unistellar after dark to go stargazing. We were enjoying getting to grips with Envision while sitting in the sunshine with the hotel's resident cats against a beautiful view of Montagne Sainte-Victoire, the same mountain Unistellar uses in some of its instruction videos.\n\nAlthough Unistellar paid for our trip to review Envision, all thoughts and opinions on the product are entirely our own and impartial.\n\nThe make-or-break design element of any pair of binoculars is usually its size and weight. Although the Envision are physically quite big, and certainly larger than a typical pair of 10x50s, they actually feel surprisingly lightweight. On paper, 2.65 pounds (1.2 kg) sounds heavy, but somehow Unistellar has engineered them to feel surprisingly light in the hand, making them easier to handle than we expected. That said, our arms did still get a little tired when stargazing, which also made the views a little wobbly, so we'd definitely consider investing in a monopod for extended sessions."
   },
   {
     "title": "How to spot a quark–gluon plasma when light nuclei collide",
@@ -758,19 +860,6 @@
     "preview": "Researchers at the University of Massachusetts Amherst have uncovered a promising new strategy for designing plastics that resist flames and slow the movement of heat while remaining strong and flexible. Their approach involves manipulating the tiny vibrations that carry thermal energy through a material, potentially opening the door to a new generation of insulating plastics.\n\nThe discovery could have a wide range of practical applications, from lightweight insulation for spacesuits and thermal protection systems for spacecraft to advanced construction materials that help reduce energy losses from heating and cooling.\n\nThermal conductivity describes how readily heat travels through a material. Materials with high thermal conductivity allow heat to move easily, while those with low thermal conductivity (low heat transfer) act as effective insulators. A common way to improve insulation is to incorporate small pockets of air, which conduct heat poorly. Although this technique works well for inorganic materials, introducing air pockets into plastics can compromise their strength and make them more difficult to manufacture."
   },
   {
-    "title": "Meet the mysterious life lurking under the polar ice caps",
-    "link": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
-    "slug": "meet-the-mysterious-life-lurking-under-the-polar-ice-caps-4814565e",
-    "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
-    "category": "Astrophysics",
-    "sourceName": "Scientific American",
-    "image": "https://static.scientificamerican.com/dam/asset/926009bb-4545-4526-a79b-d7b2d3883f46/life-in-ice-500x288.jpg?m=1797022518.443&w=1200",
-    "isReal": true,
-    "summary": "To the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it’s a place to survive and thrive—and it offers clues about possible life on other pla…",
-    "excerpt": "To the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it’s a place to survive and thrive—and it offers clues about possible life on other planets",
-    "preview": "Meet the mysterious life lurking under the polar ice caps\n\nTo the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it’s a place to survive and thrive—and it offers clues about possible life on other planets\n\nTo the naked eye, the frozen surface of the Arctic Ocean looks like a barren wasteland. But if you looked closer, you’d see that sea ice is actually a highly porous, three-dimensional labyrinth of liquid brine channels. Inside this maze, a diverse microbial community of bacteria, algae and viruses endures extreme cold, high salt concentrations, months of total polar darkness, and sudden spring melts.\n\nScientists have struggled for decades to understand how this ecosystem functions, facing challenging field conditions and the difficulty of maintaining ice in standard laboratory settings. Jody Deming, a biological oceanographer at the University of Washington, helped to ease the way, by pioneering techniques to study life in ice under the microscope. Her work has revealed that some microbes don’t just survive in sea ice, they thrive in it — helping to convince astrobiologists that life may be found on the icy moons of Jupiter and Saturn.\n\nDeming recently coauthored a comprehensive review on life in the frozen ocean in the Annual Review of Marine Science. She recounted to Knowable Magazine how microbes end up inside ice and how some dwell happily within it, and how life might have weathered the coldest periods in Earth’s history.\n\nIf you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today."
-  },
-  {
     "title": "We may have spotted the first exomoons",
     "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
     "slug": "we-may-have-spotted-the-first-exomoons-b68feb48",
@@ -809,19 +898,6 @@
     "preview": "A fusion reactor in China has reportedly broken duration records by continuously maintaining a plasma reaction for 3 hours and 9 minutes.\n\nThe company behind the achievement, Energy Singularity, announced on its website that the record-breaking experimental run was the 10,534th test of its prototype HH70 reactor.\n\nDuring the test, HH70 reportedly sustained plasma at 10 million degrees Celsius for more than 3 hours. If the results are verified, it would be a record duration for such a run.\n\nToday’s nuclear power plants rely on fission reactions, where atoms are smashed apart to release energy and smaller particles. Fusion works in reverse, squeezing smaller particles together into larger atoms. Fusion can create more energy, with none of the resulting radioactive waste created by fission, but we don’t yet have a practical way to harness this process in a power plant."
   },
   {
-    "title": "Sand dunes could shed light on ancient climate, both on Earth and on Mars",
-    "link": "https://physicsworld.com/a/sand-dunes-could-shed-light-on-ancient-climate-both-on-earth-and-on-mars/",
-    "slug": "sand-dunes-could-shed-light-on-ancient-climate-both-on-earth-and-on-mars-76b059ad",
-    "pubDate": "Fri, 11 Dec 2026 12:00:17 +0000",
-    "category": "Optics",
-    "sourceName": "Physics World",
-    "image": "https://physicsworld.com/wp-content/uploads/2026/12/sossusvlei-dunes.jpeg",
-    "isReal": true,
-    "summary": "Every grain of sand has a story to tell, and physicists have just written a new chapter in it. By showing that the size of sand grains in a dune depends on the strength of the wind…",
-    "excerpt": "Every grain of sand has a story to tell, and physicists have just written a new chapter in it. By showing that the size of sand grains in a dune depends on the strength of the winds that built the dune in the first place, a team at Stanford University in the US has created a new link between present-day observations and ancient climate conditions – both on Earth and on other planets in our Solar System. Dunes are commonplace on Earth, but they are also present on Venus and Mars. They have even been observed on Saturn’s moon Titan and the comet 67P/Churyumov-Gerasimenko. Wherever they are and whatever they are made of, though, they all form when small grains of sediment get spread around by wind. Individual sand grains in a dune will remain stationary until the wind reaches a critical speed known as the transport threshold. Once this threshold is crossed, the grains begin to hop…",
-    "preview": "Every grain of sand has a story to tell, and physicists have just written a new chapter in it. By showing that the size of sand grains in a dune depends on the strength of the winds that built the dune in the first place, a team at Stanford University in the US has created a new link between present-day observations and ancient climate conditions – both on Earth and on other planets in our Solar System.\n\nDunes are commonplace on Earth, but they are also present on Venus and Mars. They have even been observed on Saturn’s moon Titan and the comet 67P/Churyumov-Gerasimenko. Wherever they are and whatever they are made of, though, they all form when small grains of sediment get spread around by wind.\n\nIndividual sand grains in a dune will remain stationary until the wind reaches a critical speed known as the transport threshold. Once this threshold is crossed, the grains begin to hop ballistically across the ground in a form of movement known as saltation. Each time a sand grain crashes back to the ground, it causes surrounding grains to bounce into the air, creating a self-sustaining cascade of moving sand.\n\nPreviously, researchers had used the shapes and orientations of dunes to calculate the direction of dune-forming winds and how long they lasted. Until now, however, they could not determine how fast the winds were blowing."
-  },
-  {
     "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
     "slug": "this-metal-normally-needs-1-800-f-to-restructure-researchers-did-it-at-room-temperature-5fb92576",
@@ -846,18 +922,6 @@
     "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
     "excerpt": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
     "preview": "Dark matter physicists were thrown into a frenzy this year when researchers at the LUX-ZEPLIN (LZ) detector in South Dakota announced they may have found a particle of dark matter. This strange stuff makes up about 85 per cent of all the matter in the universe, but so far every search for its true nature has left scientists stymied: we know it’s there because of its gravitational effects on visible matter, but we have no clue what it’s made of. That may be about to change.\n\nThe hint of a dark matter particle came in the form of a flash of light inside the tank of liquid xenon that constitutes the main body of the LZ detector. One of these flashes occurs when a particle – ideally a dark matter particle – smashes into a xenon nucleus. Then, researchers use the light to attempt to reconstruct the interaction between the particle and the nucleus, hopefully lending some insight as to the nature of the dark matter particle.\n\nThe telescope that could reveal what dark matter and dark energy are"
-  },
-  {
-    "title": "Coherent electron transport across twin boundaries in copper",
-    "link": "https://physicsworld.com/a/coherent-electron-transport-across-twin-boundaries-in-copper/",
-    "slug": "coherent-electron-transport-across-twin-boundaries-in-copper-fce56b3a",
-    "pubDate": "Thu, 10 Dec 2026 15:38:14 +0000",
-    "category": "Condensed Matter",
-    "sourceName": "Physics World",
-    "image": "https://physicsworld.com/wp-content/uploads/2026/12/wavy-lines-square-Shutterstock_elic.jpg",
-    "isReal": true,
-    "summary": "Copper is widely considered one of the most important metals in modern technology because it is used to carry signals between components in microchips. As electronic devices have b…",
-    "excerpt": "Copper is widely considered one of the most important metals in modern technology because it is used to carry signals between components in microchips. As electronic devices have become increasingly miniaturized, understanding the role of crystal defects has become more important, since such defects can scatter electrons and increase electrical resistance. Electrons in metals behave as quantum waves, and when these waves interact they can produce interference patterns. This quantum behaviour is often disrupted by defects such as impurities or grain boundaries, causing electrons to lose coherence. In this work, the researchers grew exceptionally high quality single crystal Cu(111) films. This approach largely eliminated ordinary grain boundaries, which are interfaces where neighbouring crystals have different orientations and are typically a major source of electron scattering. The…"
   },
   {
     "title": "Quantum stopwatch could be powered by chaos",
@@ -971,8 +1035,8 @@
     "sourceName": "Quanta Magazine",
     "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
     "isReal": true,
-    "summary": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the u…",
-    "excerpt": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare. Source"
+    "summary": "I ’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the …",
+    "excerpt": "I ’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare. Source"
   },
   {
     "title": "Quantum and classical physics may not be that different, after all",
@@ -1078,19 +1142,6 @@
     "preview": "The finals of the DARPA Triage Challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market, leaving 54 casualties behind. Some were trapped in collapsed buildings and basements, some were slumped in cars, some were lying out in the open, and some were walking around asking for help.\n\nThe challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs.\n\nTriage is a standard part of emergency response, but improving it is a challenge, since real disasters can’t be studied like lab experiments. “All mass casualty or disaster scenarios are unique because you can’t predict them,” said Jeremy Pamplin, a physician, retired US Army colonel, and the DARPA program manager who ran the challenge.\n\nTrauma patients can’t consent ahead of time, and nobody knows when they’ll need attention. To make the challenge more informative, DARPA built its disaster scenarios as comparisons: how do robot-assisted teams perform against a baseline of two medics working alone?\n\nThe finals, held at Disaster City, a training facility near College Station, Texas, ran from November 5 to 13, 2026, and worked like a tournament. Teams first went through four tests: finding casualties, spotting life-threatening bleeding and airway problems within five minutes, assessing injuries, and measuring vital signs from a distance."
   },
   {
-    "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-    "slug": "scientists-may-have-finally-solved-a-50-year-old-mystery-about-nitrogen-afc17bb9",
-    "pubDate": "Thu, 03 Dec 2026 05:12:00 EST",
-    "category": "Optics",
-    "sourceName": "ScienceDaily",
-    "image": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
-    "isReal": true,
-    "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theore…",
-    "excerpt": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-    "preview": "Nitrogen makes up roughly 78% of Earth's atmosphere and is one of the most familiar elements in nature. Its molecules consist of just two nitrogen atoms joined by a strong chemical bond. Yet despite this seemingly simple arrangement, nitrogen can exhibit remarkably complex behavior when subjected to extreme pressures and temperatures.\n\nNow, an international research team led by Professor Xiaodi Liu of the Hefei Institute of Solid State Physics, part of the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, has determined the elusive structure. In collaboration with researchers from the University of Edinburgh and other international institutions, the team combined experiments under high pressure with advanced theoretical calculations.\n\nThe findings were published in the journal Matter and Radiation at Extremes.\n\nAlthough nitrogen is typically encountered as a gas, it can become a liquid or solid under appropriate temperature and pressure conditions. Solid nitrogen can also exist in several distinct crystalline forms, known as phases. Each phase is characterized by a particular arrangement of molecules or atoms.\n\nChanges in temperature and pressure can cause nitrogen molecules to reorganize, producing different crystal structures with distinct physical properties. Scientists identify many of these phases using letters from the Greek alphabet.\n\nThe researchers discovered that gamma nitrogen remains stable across a considerably broader range of temperatures and pressures than previously believed. Its stability range also overlaps with those of several other molecular phases of nitrogen, highlighting the complexity of its behavior under extreme conditions."
-  },
-  {
     "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
     "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
     "slug": "oxford-scientists-discover-a-material-that-breaks-a-fundamental-rule-of-solar-energy-523d6107",
@@ -1130,12 +1181,34 @@
     "preview": "After decades of being dismissed, a group of particles called paraparticles has been seen emerging inside a quantum simulator. Coming only a year after a mathematical breakthrough in our understanding of paraparticles, this experiment complicates our view of the quantum world.\n\nQuantum particles are classified by what happens when two of them swap places and by how many can have the same quantum state simultaneously. Bosons, for example, can be swapped at no penalty, and infinitely many can share a quantum state. Fermions are their opposite; swapping them incurs a change in their quantum states, and two or more fermions can never occupy the same quantum state.\n\nThe ‘impossible’ particle hinting at the universe’s biggest secrets\n\nIn the 1950s, researchers theorised other types too, but it seemed impossible to experimentally distinguish them from fermions and bosons. But in 2025, Kaden Hazzard at Rice University in Texas and Zhiyuan Wang at the Perimeter Institute in Canada argued that this doesn’t have to be the case.\n\nTheir mathematical work made the case for the possibility of finding signs of paraparticles in experiments. Now, Max Hays at Massachusetts Institute of Technology (MIT) and his colleagues have used a quantum simulator to do exactly that."
   },
   {
+    "title": "Reading a Tumor as a Material",
+    "link": "http://link.aps.org/doi/10.1103/Physics.19.175",
+    "slug": "reading-a-tumor-as-a-material-8c5465c4",
+    "category": "Condensed Matter",
+    "sourceName": "APS Physics",
+    "image": "https://images.pexels.com/photos/3662919/pexels-photo-3662919.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "isReal": false,
+    "summary": "Author(s): Haicen Yue Liquid-crystal physics offers clues to how invasive breast cancer organizes itself, potentially pointing to a prognostic tool and a possible avenue for treatm…",
+    "excerpt": "Author(s): Haicen Yue Liquid-crystal physics offers clues to how invasive breast cancer organizes itself, potentially pointing to a prognostic tool and a possible avenue for treatment research. [Physics 19, 175] Published Wed Dec 16, 2026"
+  },
+  {
+    "title": "Antineutrinos Uncover Gaps in Interaction Models",
+    "link": "http://link.aps.org/doi/10.1103/Physics.19.s158",
+    "slug": "antineutrinos-uncover-gaps-in-interaction-models-caab262d",
+    "category": "High Energy",
+    "sourceName": "APS Physics",
+    "image": "https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "isReal": false,
+    "summary": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics 19, s158] Published Wed De…",
+    "excerpt": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics 19, s158] Published Wed Dec 16, 2026"
+  },
+  {
     "title": "Filling a Vessel with Ultracold Neutrons",
     "link": "http://link.aps.org/doi/10.1103/Physics.19.s152",
     "slug": "filling-a-vessel-with-ultracold-neutrons-6f354bbc",
     "category": "High Energy",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/60022/pexels-photo-60022.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Rachel Berkowitz A new facility’s first production run breaks the record for accumulating and storing the low-energy particles. [Physics 19, s152] Published Tue Dec 15, …",
     "excerpt": "Author(s): Rachel Berkowitz A new facility’s first production run breaks the record for accumulating and storing the low-energy particles. [Physics 19, s152] Published Tue Dec 15, 2026"
@@ -1146,7 +1219,7 @@
     "slug": "the-dawn-of-nuclear-timekeeping-cb814cf4",
     "category": "Nuclear Physics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/3044470/pexels-photo-3044470.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/5473068/pexels-photo-5473068.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental …",
     "excerpt": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental physics. [Physics 19, 172] Published Mon Dec 14, 2026"
@@ -1157,7 +1230,7 @@
     "slug": "electrolyte-flow-gives-particles-a-lift-62b6784c",
     "category": "High Energy",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/60022/pexels-photo-60022.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/256302/pexels-photo-256302.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu…",
     "excerpt": "Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu Dec 10, 2026"
@@ -1168,7 +1241,7 @@
     "slug": "efficiency-boost-for-particle-accelerators-b0cb73fe",
     "category": "High Energy",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/256302/pexels-photo-256302.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics 19, s162] Published Thu Dec 10, 20…",
     "excerpt": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics 19, s162] Published Thu Dec 10, 2026"
@@ -1179,7 +1252,7 @@
     "slug": "snapshot-roman-s-space-safari-cbe46578",
     "category": "Astrophysics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/110854/pexels-photo-110854.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/1169754/pexels-photo-1169754.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026",
     "excerpt": "NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026"
@@ -1190,7 +1263,7 @@
     "slug": "coffee-droplets-form-rings-dunes-and-disks-3c070535",
     "category": "Condensed Matter",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/256262/pexels-photo-256262.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): David Ehrenstein Air blowing across an evaporating colloid droplet alters evaporation rates and internal fluid flows, which changes the resulting residue pattern. [Physi…",
     "excerpt": "Author(s): David Ehrenstein Air blowing across an evaporating colloid droplet alters evaporation rates and internal fluid flows, which changes the resulting residue pattern. [Physics 19, s163] Published Wed Dec 09, 2026"
@@ -1201,7 +1274,7 @@
     "slug": "tiny-detector-has-triple-vision-9da96f7c",
     "category": "Nanotech",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/3735707/pexels-photo-3735707.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/8438993/pexels-photo-8438993.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Ryan Wilkinson A single microscopic detector, combined with machine learning, can determine the brightness, color, and polarization of incoming light. [Physics 19, s148]…",
     "excerpt": "Author(s): Ryan Wilkinson A single microscopic detector, combined with machine learning, can determine the brightness, color, and polarization of incoming light. [Physics 19, s148] Published Tue Dec 08, 2026"
@@ -1212,7 +1285,7 @@
     "slug": "magnetars-in-milliseconds-6e193fea",
     "category": "Astrophysics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/39561/solar-flare-sun-eruption-energy-39561.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/2150/sky-space-dark-galaxy.jpg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately. …",
     "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately. [Physics 19, 167] Published Mon Dec 07, 2026"
@@ -1234,7 +1307,7 @@
     "slug": "blood-spectrum-captures-new-information-7aab7bbc",
     "category": "Plasma Physics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/110854/pexels-photo-110854.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/4597922/pexels-photo-4597922.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Mark Buchanan Data from thousands of participants suggest that the infrared spectrum of blood plasma carries rich biochemical information that could be used for diagnost…",
     "excerpt": "Author(s): Mark Buchanan Data from thousands of participants suggest that the infrared spectrum of blood plasma carries rich biochemical information that could be used for diagnostic purposes. [Physics 19, 168] Published Fri Dec 04, 2026"
@@ -1256,7 +1329,7 @@
     "slug": "x-rays-expose-entanglement-0baba8f7",
     "category": "Quantum Physics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/5473182/pexels-photo-5473182.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Ryan Wilkinson Experiments establish x-ray spectroscopy as a new way to investigate many-body quantum entanglement in solids. [Physics 19, s156] Published Thu Dec 03, 20…",
     "excerpt": "Author(s): Ryan Wilkinson Experiments establish x-ray spectroscopy as a new way to investigate many-body quantum entanglement in solids. [Physics 19, s156] Published Thu Dec 03, 2026"
@@ -1267,7 +1340,7 @@
     "slug": "keeping-time-with-correlated-quantum-ticks-31e82665",
     "category": "Quantum Physics",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors, improving its precision over many ticks.…",
     "excerpt": "Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors, improving its precision over many ticks. [Physics 19, 164] Published Wed Dec 02, 2026"
@@ -1278,7 +1351,7 @@
     "slug": "tying-bright-light-in-knots-b8595466",
     "category": "High Energy",
     "sourceName": "APS Physics",
-    "image": "https://images.pexels.com/photos/256302/pexels-photo-256302.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "image": "https://images.pexels.com/photos/632470/pexels-photo-632470.jpeg?auto=compress&cs=tinysrgb&w=800",
     "isReal": false,
     "summary": "Author(s): Philip Ball A new type of knotted light structure can trap and move tiny particles. [Physics 19, 165] Published Tue Dec 01, 2026",
     "excerpt": "Author(s): Philip Ball A new type of knotted light structure can trap and move tiny particles. [Physics 19, 165] Published Tue Dec 01, 2026"
